@@ -1,0 +1,20 @@
+{
+  "agent": "cl-6.decisions@dinis",
+  "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+  "status": "active",
+  "fingerprint": "sha256:2e17dab4234a3ff1",
+  "signing_fingerprint": "sha256:9f5826203814dc0e",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBG3QBdZw7MF9gkLylsdbF/XExmbcacIiw0KfHSeOxlCXAKj3UkJZpeFIe6XS/G0u2YDApVVkSqiGMf8s+pXtpAo=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAoLPolrWDef3ivDOeFFUJ\nuQSGMq66PDdt+Da6a6VvKgHHHsvfJacQxy4EjdsI4WBGMWmsm1+4ndN7Pb/OKE8X\n4GafmBy+AgyofsLeK36rq5PlFbEbIhjBqPPfC3q0LC+30NzSiB4PbrQs9oEXN0Gl\nWQZNyZcd2acfKZP9u1YL+9VkAD9riVK47UMqLkwfJsgSndiiunsqPuQ1e2NeB2Vu\nfirLdSqrK+fKVh1CVcK6DZgZRDc80xTLO8gPx7oLkaUVo7zAJPyPZyDLRFwT1puU\n34/c0h1OX/MeYpXUnT3QSNriIJO6wrFYYG0HkENoFQ6zmPCCRmX5GkBKReDO168J\n7kZwh6WywoI/fhskFQurremwfxMzKyVqwM/L9EEqSYrABYEVvIogLNfoemSCGUFI\nG70BgAEGk48FR2lGDmBFAoL22l9WCOjSTlvtkWODM8W0BLnvPV6MeU4YBlUiszOG\ngDhXuL4452L9dsVHvupEusjsHV+4jOWgO8s9bOdnvtN4wVY8hsqAB/IRn2irP4Sn\nTbncXIRNbluQWl8yiYBqYdbnalMVQeDLNrAJTZL8+MInNdkFS5y2Q3hlP5l9YqV+\nNi1CfsUiGWS6jdoDJE+ztfxDpmpTTtw2j4ZxRVWoStDxVK718WULBk0ech6cpOH/\navQ+EhqaCw8BkgG3I7LqCM0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEbdAF1nDswX2CQvKWx1sX9cTGZtxp\nwiLDQp8dJ47GUJcAqPdSQlml4Uh7pdL8bS7ZgMClVWRKqIYx/yz6le2kCg==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-6-decisions-sovereignwebsite",
+    "fingerprint": "sha256:2e17dab4234a3ff1",
+    "signing_fingerprint": "sha256:9f5826203814dc0e"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "ssh_sha256": "SHA256:J38Tm7MwZ7BQqXvt5M7Jd56ZqkmljOEEqpDcglGYGxs",
+  "active_from": "2026-12-05T15:01:16Z",
+  "note": "First key in this repository. Earlier keys of this agent, from the old home, are carried as site/keys/superseded/ files in the snapshot."
+}
