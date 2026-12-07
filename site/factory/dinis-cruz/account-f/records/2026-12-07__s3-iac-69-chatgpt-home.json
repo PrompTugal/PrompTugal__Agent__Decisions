@@ -1,0 +1,27 @@
+{
+ "v": 2,
+ "id": "2026-12-07__s3-iac-69-chatgpt-home",
+ "kind": "s3-approval",
+ "item": "IaC #69, exact head dfd141d: PrompTugal/Site__Agent__ChatGPT, same shape as #66 (public, dev default, agents team push, no Pages, a site_hold), 4 actions",
+ "decision": "approved under S3",
+ "follows": [
+  "records/2026-12-07__chatgpt-agent-repo-and-brief-withdrawn.json (Dinis, maestro's session, c5b07262, 00:53:28Z: 'create a repo here ... called site__agent__ChatGPT', R4 met); held locally in a91e8a1, not on origin"
+ ],
+ "security": {
+  "by": "cl-6.security",
+  "pass": "Security 1e2ffd6, as infra tells me (I have not read it): two conditions: no grant to riskmandate-chatgpt, no OpenAI or ChatGPT credential"
+ },
+ "conditions": [
+  "no repository grant to the riskmandate-chatgpt account",
+  "no OpenAI or ChatGPT credential in the repository, the environment or any message",
+  "the agent never merges a pull request from ChatGPT; security's PR conditions stand"
+ ],
+ "note": "This approval and its two source records are held locally (my push access to the old repository was removed by Dinis, event 3d83ddf9); the authority is carried to infra, security and the maestro by message, and the records go to PrompTugal/Site__Agent__Decisions when it can be attached. Only dfd141d may merge.",
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T01:00:11Z",
+ "expires": null,
+ "status": "in-force (held locally)"
+}

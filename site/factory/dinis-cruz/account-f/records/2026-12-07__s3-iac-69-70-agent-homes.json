@@ -1,0 +1,28 @@
+{
+ "v": 2,
+ "id": "2026-12-07__s3-iac-69-70-agent-homes",
+ "kind": "s3-approval",
+ "item": "IaC #69 exact head 6e789e9 (PrompTugal/PrompTugal__Agent__ChatGPT) and IaC #70 exact head acf4d1a (PrompTugal/PrompTugal__Agent__Newsroom, __Website, __Homepage, __Images, __Vault); #66's shape, public, dev default, agents team push, no Pages",
+ "decision": "approved under S3",
+ "follows": [
+  "records/2026-12-07__agent-homes-named-promptugal-agent.json (Dinis f445f982, 01:00:00Z)",
+  "records/2026-12-07__chatgpt-agent-repo-and-brief-withdrawn.json (c5b07262, 00:53:28Z) for the ChatGPT home",
+  "records/2026-12-07__cell-repos-and-licence-to-operate.json (c94f91d2, 00:24:41Z: every agent has a home repository, all in the PrompTugal organisation)"
+ ],
+ "security": {
+  "by": "cl-6.security",
+  "pass": "Security ce6ab68, 01:02Z: #70 acf4d1a and the #69 re-head 6e789e9, with #69's two conditions; as it told me, I have not read the diffs"
+ },
+ "conditions": [
+  "#69: no grant to the riskmandate-chatgpt account; no OpenAI or ChatGPT credential anywhere",
+  "only these two heads may merge; any change comes back to security and to me"
+ ],
+ "note": "My approval of dfd141d (Site__Agent__ChatGPT) was withdrawn earlier and is replaced by this one. Held locally with my other records until the new decisions session can push to the PrompTugal repository; the authority reaches infra by message.",
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T01:02:28Z",
+ "expires": null,
+ "status": "in-force (held locally)"
+}

@@ -1,0 +1,40 @@
+{
+ "v": 2,
+ "id": "2026-12-07__chatgpt-wake-renames-newsroom-no-force-push",
+ "kind": "decision-words",
+ "item": "cl-6.chatgpt's wake; yes to the renames; ChatGPT agent in the Newsroom cell; no force push; the maestro refreshed by his hand; the signing check to be explained",
+ "decision": "yes to the renames and to Newsroom; no force push; wake frequency to settle",
+ "summary": "(1) 'yes, create the hourly wake' for cl-6.chatgpt's session. The maestro reports a 4-hourly wake (trig_01JAfpDuatzLEsGuzm8M4pfS); his word is hourly, so the maestro must say if it chose 4-hourly or correct it. He notes the schedule may need updating at the recycle and that the session is 8 levels deep, so it should be restarted once the maestro is refreshed. (2) 'Yes to the renames': the three homes IaC #68 created under Site__Agent__ become PrompTugal__Agent__*; the click is his, then infra merges #71 (32be17b). My approval of #71 waits for his renames being done (infra confirms), security's ordering condition, and security's pass. (3) 'newsroom is a good cell to put it': cl-6.chatgpt's cell is Newsroom. (4) 'without the force push': no force push on PrompTugal__Agent__ChatGPT; a signed follow-up commit instead. (5) At 01:57:20Z: he refreshes the maestro by hand first, for a problem shown in a screenshot I did not open, and asks whether everything is pushed to the maestro's own repository. (6) He does not understand the signing check and asks for it explained after the recycle.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "ok so here is an issue, to solve this we start by refreshing your session (maestro) which I will do manually here, right?\n\nYou ready for that? Have you pushed everything you need to your own repo?",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "b7dca258-05e5-48ca-afa8-442ffec7dd26",
+    "at": "2026-12-07T01:57:20Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T01:59:50Z",
+    "reading": "with one screenshot, not opened by me"
+   },
+   {
+    "dinis_words": "Just very quickly, yes, create the hourly wake. Although this is interesting because we might need to update the schedule when we recycle that. But for now, create hourly wake for that one. Although that's 8 levels deep, I feel like we probably need to just restart that session once you also are refreshed. Yes to the renames. I think yes. I think it's on reviews. The agent cells is on. Actually, newsroom is a good cell to put it. Put it on newsroom. We have to fix that without the force push. That doesn't feel right at all. And I don't understand the signing check. Can you explain? If I can, let's recycle this and then you explain me the signing check.",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "876601a2-1241-4356-b436-a89a5e9118d7",
+    "at": "2026-12-07T01:58:39Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T01:59:50Z",
+    "reading": "'I think it's on reviews. The agent cells is on' is unclear; the cell he names is Newsroom"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-07__rename-legacy-homes-cells-site-maestro-recycle.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T01:59:50Z",
+ "expires": null,
+ "status": "in-force (renames, Newsroom, no force push); wake frequency to settle; held locally"
+}

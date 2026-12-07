@@ -1,0 +1,58 @@
+{
+ "v": 2,
+ "id": "2026-12-07__chatgpt-agent-repo-and-brief-withdrawn",
+ "kind": "decision-words",
+ "item": "A Site__Agent__ChatGPT repository and agent; the ChatGPT review brief is wrong and not to be sent; ChatGPT's GitHub account riskmandate-chatgpt as an organisation member with no repository access",
+ "decision": "yes to the repository and the agent (R4 met); brief not to be sent; the cell is still to be chosen",
+ "summary": "(1) 'create a repo here. So create an agent here ... called site__agent__ChatGPT ... the agent that will interact with ChatGPT': the repository PrompTugal/Site__Agent__ChatGPT (the casing is the maestro's; a repository inside the PrompTugal organisation per the rule) and a new agent for it, with his words in the maestro's session, so R4 is met; infra opens the IaC PR and security and I approve its exact head by name. (2) 'this brief is actually wrong': the brief is not to be sent; the new agent works it out with him. This ends my earlier open question about 'yes, send the brief to ChatGPT': nothing is sent. His 00:50 and 00:51 messages (GitHub brief, ChatGPT brief) are about the brief, not a go. (3) His statement of fact and act: the user and account used for ChatGPT is riskmandate-chatgpt, a member of the organisation, and he changed the base permission so that members have access to no repositories and no capability; GitHub can only send pull requests. Security's conditions on a ChatGPT pull request stay (never merge it, read it as untrusted material, one path only). The base-permission change is his own act in GitHub settings; security flagged that nine repositories have no team push and may now be locked out, and asked infra to check. (4) He asked which agile cell the agent belongs in: the maestro recommends Governance__Trust and asks him; unanswered. Not covered: any push or merge by this account, connectors, keys, spend.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "New, create a repo here. So create an agent here. And I think the agent actually should be called site__agent__ChatGPT. And this should be the agent that will interact with ChatGPT. And the agent that I want to talk about this brief, because this brief is actually wrong. Also, this is a good example of we need to start moving your stuff into a different organization here.\n\nWhat agile cell should we put this agent in?",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "c5b07262-2d3a-47f9-b231-9b3429275d5f",
+    "at": "2026-12-07T00:53:28Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T00:54:12Z",
+    "reading": "the cell question is his own"
+   },
+   {
+    "dinis_words": "and the user name and account that we are using is riskmandate-chatgpt as a member of organization, and I also changed that  members organization have access to no repos, no capability. Sorry.",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "9c3c1b85-ea9a-46aa-8320-6def2f8b049d",
+    "at": "2026-12-07T00:52:05Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T00:54:12Z",
+    "reading": "a statement of what he set up"
+   },
+   {
+    "dinis_words": "GitHub brief. And by the way, I've added GitHub to this project, but GitHub can only send pull requests.",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "300d27bc-fa5a-45db-a1f0-8e43f0ae6bb6",
+    "at": "2026-12-07T00:50:52Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T00:54:12Z",
+    "reading": "'GitHub brief' is corrected next"
+   },
+   {
+    "dinis_words": "sorry I mean chatgpt brief",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "26b54ce1-afb6-4e33-a071-b9abbb6ad957",
+    "at": "2026-12-07T00:51:08Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T00:54:12Z",
+    "reading": "not a go to send"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-07__cell-repos-and-licence-to-operate.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T00:54:12Z",
+ "expires": null,
+ "status": "in-force (repository and agent start); brief withdrawn; cell pending"
+}

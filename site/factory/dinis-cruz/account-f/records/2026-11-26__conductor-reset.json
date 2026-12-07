@@ -1,0 +1,64 @@
+{
+ "v": 2,
+ "id": "2026-11-26__conductor-reset",
+ "kind": "session-reset",
+ "item": "D-CONDUCTOR-RESET (cl-6.conductor@PrompTugal.dinis)",
+ "decision": "grant",
+ "summary": "Replace cl-6.conductor@PrompTugal.dinis's session (8 repositories attached against a grant of 1) with a new session attached only to PrompTugal/PrompTugal__Agent__Conductor. This narrows access by 7 repositories and can be reversed.",
+ "change": {
+  "old_session": "session_016CrbJKttr9TiHHDsuGnmF1",
+  "new_session": {
+   "title": "cl-6.conductor@PrompTugal.dinis",
+   "source": "https://github.com/PrompTugal/PrompTugal__Agent__Conductor",
+   "branch": "dev",
+   "repositories": [
+    "PrompTugal/PrompTugal__Agent__Conductor"
+   ],
+   "model": "same as the old session (Opus)",
+   "environment": "the limited environment named \"Default\", NOT \"Default (Full Network access)\" (that one carries three credential variables the conductor does not need)",
+   "permission_mode": "auto",
+   "first_prompt_must_state": "no add_repo, no create_session, no scheduled task (create, update or fire)"
+  },
+  "steps": [
+   "the old session writes its hand-over (restart.md, now.md) in PrompTugal__Agent__Conductor and pushes it to dev",
+   "cl-6.maestro@dinis creates the new session with exactly the settings above, and no other repository",
+   "the new session confirms it has onboarded from restart.md",
+   "cl-6.maestro archives the old session (archive, not delete: the transcript stays)"
+  ],
+  "not_covered": "any other repository, connector, extra allowed tool, a wider permission mode, a scheduled task, or deleting anything; each of those needs its own decision"
+ },
+ "authority": {
+  "dinis_words": "yes, start the new conductor session with only your repo , BUT, you should not need me to say this, this decision is a simple one for my decisions agent to make, and we need a setup where that works\n\ncan you try it?",
+  "session": "https://claude.ai/code/session_016CrbJKttr9TiHHDsuGnmF1",
+  "event_uuid": "b3587b4a-3fe0-4390-bd73-dcdf82babb9b",
+  "at": "2026-11-26T16:06:40Z",
+  "client": "web_claude_ai",
+  "checked_by_recorder": "read in that session's transcript with list_events at 2026-11-26T16:08Z",
+  "also": "a change that only narrows access, within cl-6.decisions' endorsement for account F (decisions-f.json)"
+ },
+ "evidence": [
+  "cl-6.security@PrompTugal.dinis access review A3 (commits d839570, b3a2ac1): 8 repositories against a grant of 1, as cited by cl-6.conductor; not re-read by the recorder",
+  "cl-6.conductor run report 75f9f4b, as cited"
+ ],
+ "reviews": [
+  {
+   "agent": "cl-6.security@dinis",
+   "key": "sha256:02b630c1e2316fd5",
+   "opinion": "https://github.com/SovereignWebsite/Site__Agent__Security/blob/dev/site/factory/dinis-cruz/account-f/opinions/2026-11-26__conductor-reset.json",
+   "commit": "56afa9e",
+   "verdict": "agree with conditions; both conditions are written into change.new_session in this revision"
+  }
+ ],
+ "cost_note": "Counts as a session reset in the accountants' ledger.",
+ "decided_by": "Dinis Cruz (his words above), recorded and checked by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:2c3824641f5b8470",
+ "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+ "at": "2026-11-26T16:07:36Z",
+ "expires": "2026-11-27T16:00:00Z",
+ "status": "in-force",
+ "relayed_to": "decisions.b by link (endorsement condition)",
+ "revision": 2,
+ "revised_at": "2026-11-26T16:09:17Z",
+ "revision_note": "Revision 2 only tightens revision 1 (commit 05b0e60): limited environment and a first prompt that rules out add_repo, create_session and scheduled tasks. Revision 1's settings must not be used."
+}

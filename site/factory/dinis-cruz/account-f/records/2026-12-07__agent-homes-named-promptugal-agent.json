@@ -1,0 +1,32 @@
+{
+ "v": 2,
+ "id": "2026-12-07__agent-homes-named-promptugal-agent",
+ "kind": "decision-words",
+ "item": "Naming of agent home repositories: PrompTugal__Agent__<Role>, superseding Site__Agent__<Role>",
+ "decision": "direction; in force for new agent homes",
+ "summary": "'ok so we are going to go with PrompTugal__Agent__* for agents.' Agent homes are named PrompTugal__Agent__<Role> in the PrompTugal organisation. This supersedes my record 2026-12-07__names-inside-promptugal-org-and-read-only-maestro for agent homes only (cells stay AgileCell__<Domain>__<Name>). Consequences: IaC #69 (Site__Agent__ChatGPT) is to be re-headed PrompTugal__Agent__ChatGPT and my approval of dfd141d does not carry; IaC #70 (PrompTugal__Agent__Newsroom, Website, Homepage, Images, Vault) has the right shape; existing PrompTugal__Agent__ homes are used as they are. Open and his: whether the three homes #68 created (Site__Agent__Decisions, Licence-to-Operate, Maestro) are renamed by hand to PrompTugal__Agent__* or kept; a rename is not mine. Until he answers, no session is attached to them. The organisation rule in 2083bb4 stands.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "ok so we are going to go with PrompTugal__Agent__* for agents",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "f445f982-d6a8-4091-9068-fb164ba162e5",
+    "at": "2026-12-07T01:00:00Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T01:00:58Z",
+    "reading": "'PrompTugal__Agent__*' as written; it covers agent homes"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-07__names-inside-promptugal-org-and-read-only-maestro.json"
+ ],
+ "supersedes_in_part": "2026-12-07__names-confirmed-iac-67-68-approved.json for the three Site__Agent__ homes, which now wait for his rename-or-keep line",
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T01:00:58Z",
+ "expires": null,
+ "status": "in-force (held locally)"
+}

@@ -1,0 +1,23 @@
+{
+  "agent": "cl-6.decisions@dinis",
+  "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+  "status": "superseded",
+  "fingerprint": "sha256:2c56e8ec0d6cf5c1",
+  "signing_fingerprint": "sha256:f662088098fb3f4e",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBH8rODs0f/w8KYmjmncnsSFTt46qmUuA+s1vDga+usm4Y2eytWyoOhCUwQSshMIuXNu04ijt/MxFv4MP5+eWXuM=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEApQRs4iktE8Nvk++qNyM3\n21LDLWpbd8tj5HV9qhDOqjpG0kMeH7NU11qfm0SJlJlRdm+b1NxmUjIuX4kLfUfj\nwvzucOqFbreAFpSaW8xg5s3KpyKPOdN/ohP+mAyKOUbgVg66bfAtwCMZGfIuYA6+\njAlQ2Mb0+81HeYeKN8Xx/nGkDCZ0iFF7egtvkSX+X8l5eYgmtSLgzq1eY5cCuelu\nIDxGcNqiCLF+CwZJ8xcfUrVMswtQ0EZgnYeRl2ipc2CpGhFkmtbrO7X1kabfEKwy\nCgOWnqyGa2BEZAivQomV0M5AEL0AYRdp/kM+VrPkNbO/GerGEVjchJUfhw1Afwaf\nCMqaHnZjssr//c4KdGjrvorY31puivam3GxXcja2+tn99AwW/6PaX+c2i/zKJO0t\nJwcwX/o3D6ntQBJ+WHVH3glc/S5F4Ih+fzHW6F0KRr3AaX+CnzZLAA6PqoY0yCb9\nOHPWUHFlmU4v/RTEK+stqClF8a3urQRklgMLUrCnFmWESsPvPm7YUXmYN+Pxq3bB\n7lNPpU7mc6c/gkVJBB7rO/FhJ93ysXbi9OhJsiRI2hBdsgYVqUNuJifJ5kbwLv2/\nWS2/jvAZX0lQ6K0JD600wGUeu4vIfgMm+E1yJtFpNbb5+mB5MF/Wd66TJFXEbv+p\nFPMF6bXiKp0IR6VlJZib5AkCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEfys4OzR//DwpiaOadyexIVO3jqqZ\nS4D6zW8OBr66ybhjZ7K1bKg6EJTBBKyEwi5c27TiKO38zEW/gw/n55Ze4w==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-6-decisions-sovereignwebsite",
+    "fingerprint": "sha256:2c56e8ec0d6cf5c1",
+    "signing_fingerprint": "sha256:f662088098fb3f4e"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "ssh_sha256": "SHA256:tL8LuoaHpCJgq/kRhIgulT5uA0WA8wYVnlebg44oD8Y",
+  "active_from": "2026-12-03T10:50:22Z",
+  "superseded_at": "2026-12-05T15:02:33Z",
+  "superseded_by": "sha256:9f5826203814dc0e",
+  "note": "Recycle of 5 December 2026 (Dinis in cl-6.maestro's session, event c714ac43, 2026-12-05T14:59:34Z, \"yes, recycle decisions\", read at source). Stays valid for the records and commits it signed before 2026-12-05T15:02:33Z; signs nothing new. Swap signed by this key under S4 after cl-6.security's word (15:02Z).",
+  "superseded_in": "94f152975d9744011501751f3174b92d54506046"
+}

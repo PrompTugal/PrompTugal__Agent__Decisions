@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "id": "2026-12-07__s3-iac-69-rebased-head",
+ "kind": "s3-approval",
+ "item": "IaC #69, rebased head 60a590e: PrompTugal/PrompTugal__Agent__ChatGPT, entry identical to the approved 6e789e9, 4 actions",
+ "decision": "approved under S3",
+ "follows": [
+  "records/2026-12-07__s3-iac-69-70-agent-homes.json (6e789e9)",
+  "records/2026-12-07__chatgpt-agent-repo-and-brief-withdrawn.json (Dinis c5b07262)",
+  "records/2026-12-07__agent-homes-named-promptugal-agent.json (Dinis f445f982)"
+ ],
+ "security": {
+  "by": "cl-6.security",
+  "pass": "Security f61de0c, as infra tells me: same entry as 6e789e9, conditions carry over; I have not read it"
+ },
+ "conditions": [
+  "no grant to the riskmandate-chatgpt account",
+  "no OpenAI or ChatGPT credential anywhere",
+  "Org apply for this head: 4 actions, PrompTugal__Agent__ChatGPT only; infra checks it and reports",
+  "IaC #71 (32be17b, renames of the three #68 homes) is not approved here and waits for Dinis's renames and security's ordering condition"
+ ],
+ "decided_by": "cl-6.decisions@dinis under S3, on Dinis's behalf; he is told afterwards",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T01:08:13Z",
+ "expires": null,
+ "status": "in-force (held locally)"
+}

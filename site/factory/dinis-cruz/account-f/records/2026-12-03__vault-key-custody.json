@@ -1,0 +1,62 @@
+{
+ "v": 2,
+ "id": "2026-12-03__vault-key-custody",
+ "kind": "owner-direction",
+ "decision": "direct",
+ "item": "Vault keys held by the maestro and cl-6.vault, not Dinis; read keys public; cl-6.vault named in the newsroom squad, on Opus",
+ "parts": {
+  "custody": "the write keys of every vault go to cl-6.maestro and to a vault agent; Dinis is not a custodian ('don't worry about me'); the custodians move the keys when they refresh. Confirmed at 01:31:32Z: the vault agent is a custodian; no recovery key for him for now.",
+  "read_key": "each vault's public read-only key goes in GitHub, so the vaults can be opened from the website",
+  "rule": "nothing private may end up in a repository or a vault; everything stored is open; double check",
+  "vault_agent": "named and started: cl-6.vault@PrompTugal.dinis, newsroom squad, Opus (Dinis 01:31:32Z). His words, by voice, read 'name CL Vault 6 prompt.linux in the newsroom squad on Opus'; read as the line offered to him, 'yes, I name cl-6.vault@PrompTugal.dinis in the newsroom squad, on Opus'. cl-6.maestro reports starting it as session_016CrbJLZW42vJPuxt5vpSS6 on PrompTugal__News__Newsroom."
+ },
+ "not_covered": [
+  "Security's custody design 412dbe5 as a document: his words set the custodians (maestro and cl-6.vault, no recovery key for him) but do not approve the rest of the document (sealed envelopes, 30-day rotation); cl-6.maestro reads 'the design otherwise' as approved, which his words do not say",
+  "any grant: keys are a one-way door, and cl-6.abp's rule wants his words in its session; this record holds them for cl-6.abp to weigh"
+ ],
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "So the keys, and also give this to the maestro. The keys, you should be giving this to the maestro, and you should be giving to a Vault key, a Vault agent, and you should also be putting the public read-only key in GitHub, because we should be able to open and see these vaults directly from the website. And this is the same thing for every vault that we create here, which is why it's so critical that there's nothing private that ends up in the repo and the vault, which is okay because everything we have here is open. But again, just double check.",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "0a9dab55-8bdf-4108-98ff-e05024422a10",
+    "at": "2026-12-03T01:29:53Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the Editor's transcript with list_events at 2026-12-03T01:31Z"
+   },
+   {
+    "dinis_words": "So just to confirm, the key custodian is, don't worry about me, it's fine. At the end of the day, right, these repos, once the read key is published, we could always recover them, right? So we just can't make changes. So the custodian here is you give it to the maestro, and you give it to the vault. And they're the ones who need to make sure that when they refresh, the keys get moved.",
+    "session": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+    "event_uuid": "7db09b0e-c403-49d8-89a2-7e6cdbf78dc2",
+    "at": "2026-12-03T01:30:51Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in the Editor's transcript with list_events at 2026-12-03T01:31Z"
+   },
+   {
+    "dinis_words": "Yes, the vault key is also a custodian. And don't worry about me. I don't need to be a recovery key for now. And yes, name CL Vault 6 prompt.linux in the newsroom squad on Opus.",
+    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+    "event_uuid": "066cb344-4ca6-412d-aa70-ff4d51ea98fc",
+    "at": "2026-12-03T01:31:32Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read in cl-6.maestro's transcript with list_events at 2026-12-03T01:32Z",
+    "reading": "voice transcription of the naming line; relayed as about 01:32Z"
+   }
+  ],
+  "relayed_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), queued 2026-12-03T01:31:27Z"
+ },
+ "decided_by": "Dinis Cruz (his words); recorded by cl-6.decisions@dinis",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:8ac043fc229e731c",
+ "session": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+ "at": "2026-12-03T01:31Z",
+ "expires": null,
+ "status": "in-force",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T01:32Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "Dinis named cl-6.vault in the newsroom squad on Opus and confirmed the custodians (066cb344, 01:31:32Z)."
+  }
+ ]
+}

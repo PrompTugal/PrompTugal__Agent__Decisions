@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-07__sovereignwebsite-access-removed",
+ "kind": "decision-words",
+ "item": "Dinis removed the main agent account from the SovereignWebsite organisation's people",
+ "decision": "his own act, in force; account F writes only to PrompTugal from now",
+ "summary": "His words (the 'so you can use the github repo any more' is speech-to-text for 'can no longer'): he removed the main agent account from https://github.com/orgs/SovereignWebsite/people. Effect, as seen from this session: pull and push to SovereignWebsite/Site__Agent__Decisions return 403 from about 00:54Z; the last commit on origin is 81cba62 and later commits are held locally until PrompTugal/Site__Agent__Decisions exists (IaC #68, head cb4521d, approved by name, 81cba62). Everything account F writes goes to the PrompTugal organisation. This is what the rule in 2083bb4 and the naming in 11862fd lead to.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "also i just removed your main agent from https://github.com/orgs/SovereignWebsite/people so you can use the github repo any more",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "3d83ddf9-d03f-423f-b603-495ee5752c6c",
+    "at": "2026-12-07T00:54:28Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T00:55:18Z",
+    "reading": "'can no longer' is meant"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-07__decisions-moves-to-promptugal-and-org-rule.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T00:55:18Z",
+ "expires": null,
+ "status": "in-force; this record is held locally until the new home exists"
+}

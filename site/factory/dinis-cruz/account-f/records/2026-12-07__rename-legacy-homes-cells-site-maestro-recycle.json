@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-07__rename-legacy-homes-cells-site-maestro-recycle",
+ "kind": "decision-words",
+ "item": "(1) rename the legacy Site__Agent__ homes (or delete a duplicate); (2) the ChatGPT agent does not belong in Governance__Trust; (3) list the cells, and a website for the cells; (4) the maestro is recycled by him",
+ "decision": "(1) yes, rename; (2) Governance__Trust ruled out for the ChatGPT agent, cell still open; (3) and (4) directions",
+ "summary": "(1) 'rename these since they are legacy (or delete since yours looks like a duplicate)': read, with the maestro and infra, as the three homes IaC #68 created under Site__Agent__ (Maestro, Decisions, Licence-to-Operate), which become PrompTugal__Agent__<Role>; the delete alternative applies only where a PrompTugal__Agent__ duplicate already exists, and none does for these three. The rename is his own act in GitHub settings and must come before infra merges IaC #71 (head 32be17b), or IaC would create three empty duplicates. I approve 32be17b by name after security's pass and after infra tells me he has renamed them. (2) The ChatGPT agent is not a governance trust: its cell is still to be chosen. (3) He asked for a quick list of the cells and a website listing them, 'all of these guys should have websites': the maestro lists them and plans the site; sites are separate IaC and security steps. (4) 'you need to recycle the maestro ... give me the prompt, so I'll recycle for you': he recycles the maestro himself, starting at the top of the chain, so no session start is mine or the old maestro's. The message came with one screenshot (a GitHub personal-account Organizations page: membership of PrompTugal and one outside-collaborator entry); it is not a repository list and I have not copied the account name.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "rename these since they are legacy (or delete since yours looks like a duplicate)\n\nfor the chatGPT it doesn't feel like a governance trust. I think. Can you just quickly list me the the cells that we have? In fact, we should have a website with that, right? Because all of these guys should have websites. And yes, then you need to recycle the maestro. And actually, give me the prompt, so I'll recycle for you. Because usually I need to recycle the maestros because so you start at the top of the chain.",
+    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+    "event_uuid": "5a50a034-ddbd-4b76-8646-10ad78b5cd9d",
+    "at": "2026-12-07T01:01:43Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T01:07:37Z, and the screenshot opened",
+    "reading": "'these' is not shown in the message; the maestro and infra read it as the three #68 homes"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-07__agent-homes-named-promptugal-agent.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T01:07:37Z",
+ "expires": null,
+ "status": "in-force (1, 2); directions (3, 4); held locally"
+}

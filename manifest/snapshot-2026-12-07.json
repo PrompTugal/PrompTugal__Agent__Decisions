@@ -1,0 +1,2157 @@
+{
+ "anchor": "This file is the anchor: this repository's history before it is only the key commit and the seed; everything below is a snapshot, not a history copy.",
+ "taken_at": "2026-12-07T02:07:17Z",
+ "source_repository": "SovereignWebsite/Site__Agent__Decisions (the old home, kept as the archive)",
+ "source_head_local": "a93dbc71ee7e4e89dc5c3c53cfc058c637f5a0de",
+ "source_head_on_origin": "81cba62b255d467bbb4d0a51a8778806cdbedd66",
+ "note": "source_head_local includes 8 signed commits held locally (the old repository refused pushes after Dinis removed this agent from the SovereignWebsite organisation, event 3d83ddf9); source_commit values that are not on the old origin are those local commits.",
+ "scope": "account F's area only; account D's and cl-8's areas are not copied",
+ "excluded": [
+  {
+   "source_path": "site/factory/dinis-cruz/account-f/triage-2026-11-26-conductor.md",
+   "why": "names a private person (an old triage note); stays in the archive"
+  }
+ ],
+ "superseded_keys": [
+  {
+   "path": "site/keys/superseded/f662088098fb3f4e.json",
+   "signing_fingerprint": "sha256:f662088098fb3f4e",
+   "superseded_in": "94f152975d9744011501751f3174b92d54506046"
+  },
+  {
+   "path": "site/keys/superseded/8ac043fc229e731c.json",
+   "signing_fingerprint": "sha256:8ac043fc229e731c",
+   "superseded_in": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "note": "The swap commit named in the old restart notes (85737e5 for this key, 2c51e10 for the one before) was refused by the Signers check and is not in the old repository's present history; 96b8166 is the first commit that lists this key as superseded."
+  },
+  {
+   "path": "site/keys/superseded/2c3824641f5b8470.json",
+   "signing_fingerprint": "sha256:2c3824641f5b8470",
+   "superseded_in": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "note": "The swap commit named in the old restart notes (85737e5 for this key, 2c51e10 for the one before) was refused by the Signers check and is not in the old repository's present history; 96b8166 is the first commit that lists this key as superseded."
+  }
+ ],
+ "files": [
+  {
+   "path": "site/factory/dinis-cruz/account-f/abp-decisions.md",
+   "source_path": "site/factory/dinis-cruz/account-f/abp-decisions.md",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "a987e4599ce23a43fd9947d8c7658d234f914d169edee813013a7574a101ec64",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/agent.json",
+   "source_path": "site/factory/dinis-cruz/account-f/agent.json",
+   "source_commit": "8caf06a60c02d0b62d7035bcd7d4b1dfd4a34c01",
+   "sha256": "bad9912dee40c81460676faeebc49069aa16f58c34fc8b3f362702ebdbd01ea4",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/blockers-review-2026-12-03-decisions.md",
+   "source_path": "site/factory/dinis-cruz/account-f/blockers-review-2026-12-03-decisions.md",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "cc8e43e92b753d6753afb9d70192776784342a507455f8c310548e70906009e7",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/blocks/.keep",
+   "source_path": "site/factory/dinis-cruz/account-f/blocks/.keep",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/endorsement-request.json",
+   "source_path": "site/factory/dinis-cruz/account-f/endorsement-request.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "c1601bfb4aea986cf4d68d0be7b9f9f0505d37dea1671792f7226582cc3f1f1d",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/endorsement-request.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/endorsement-request.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "464ec1c397578de314534d948f6e02a07928c5508a442099f97c550eba314e78",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/handover-2026-12-03.md",
+   "source_path": "site/factory/dinis-cruz/account-f/handover-2026-12-03.md",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "51c381bd1dc7dc7f137764f2ead72c2d6bf7f978c54ca37f37c93ee7ea6b235b",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/handover-2026-12-05.md",
+   "source_path": "site/factory/dinis-cruz/account-f/handover-2026-12-05.md",
+   "source_commit": "69fd4e85d0d1bc11762fb30b302ca97fe1fe877d",
+   "sha256": "7b75541132c9e707919bca864e65299aeda3ac71bea71dd2ebecf18f1d7132a4",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/index.md",
+   "source_path": "site/factory/dinis-cruz/account-f/index.md",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "89c84c431c1f388a1c4d3a813b417fa547b1577bae3261833e729e4952e6556e",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/log.md",
+   "source_path": "site/factory/dinis-cruz/account-f/log.md",
+   "source_commit": "a93dbc71ee7e4e89dc5c3c53cfc058c637f5a0de",
+   "sha256": "4bd69397baf4b89c8d33e7309274801faa6a54fa379f1f34dcb2a51cc34c24bd",
+   "changed_in_copy": "masked another operator's agent handle"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/now.md",
+   "source_path": "site/factory/dinis-cruz/account-f/now.md",
+   "source_commit": "8caf06a60c02d0b62d7035bcd7d4b1dfd4a34c01",
+   "sha256": "6d56ccb49b365b0762c6c44555b30c848366790dcc7644f8cb1db10d87f54348",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/questions.json",
+   "source_path": "site/factory/dinis-cruz/account-f/questions.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "2ce7e53aca3c31597badaae167fb3f3d8c23e92e4d41b8017f79251eac052b5a",
+   "changed_in_copy": "masked another operator's agent handle"
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/queue.md",
+   "source_path": "site/factory/dinis-cruz/account-f/queue.md",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "1bc86c636ea13c40b88dc04d91813e8967a9ccadf127012b891782f05521cafb",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-a4-infra.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-a4-infra.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "74f6d21db49e1ed0d5a63ed7a9fbfaf8e92b3e16aec8793908a70282512c227a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-a4-infra.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-a4-infra.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "ee423b8fb628a7b78c1618f99dadd5d73ae92f7c1798d4727884da90ca837b83",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-cover-all.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-cover-all.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "52f7c88170b3ab8403f47536028712c76be315ce8e3befc24252d57c4452ddfa",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-cover-all.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-cover-all.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "4869ea93d3817f329f10999d8956bdd51248cf0da7a956972716cdc49b96d468",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-london-registry.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-london-registry.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "9de9eafddde5e3a579c751ce56ea6c6ea719360c405a1af875e81fbd6ca711c5",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-london-registry.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-london-registry.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "62ccc76fd75150c1f12df87bf01e145479b6f93c4442336daa97adf1f7af0ac2",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p10.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p10.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "2787119518021c78c793f14176cf29b655ae321bd89037300f8ba310767c805a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p10.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p10.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "edee7c9cab6ba02592caf58a253133bf8ba4a1c7258b35422e2ab7bdbb0e7cc9",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11-c-pin.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11-c-pin.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "89f606243dea4153f7e2ebce7493968d83de77451f328296d367c98940886c9a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11-c-pin.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11-c-pin.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "da2906896255f97e881acf9dd96a3ea177049b9099ce72002acbff748bebcdb6",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11-c.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11-c.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "f4310de98d146b12d0d89f0533314035529d3901ef505c7355bbc4c5b22703eb",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11-c.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11-c.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "f1780a9668fe84bc24de5164df15982f35f74d44a3441415d9791e2996b34686",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11-h.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11-h.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "791da7b887722d3f44942ec621697c85020be3c7fbc4bcf9ac224a883f18a31e",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11-h.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11-h.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "761b225e014b1e0c43ecafb714f98b39ab102de0ceed3883c2e118830457e3b2",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11g.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11g.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "b8773ae8952a6b218bb0e2a2fbbce4c22734264f4e71db10a2a8e94c91294f66",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11g.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p11g.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "de43b76d0c788cc8a319f6466f05101599905a188989d3f380ad867515f2f9dc",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p2.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p2.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "0fb195e8cdd442602540cc1924aef4483a8fa1f0dc136b89e50cdaf1b00dfbd7",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p2.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p2.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "e5ca03336dd8bb46b7bd03d089a621142755e70753de8216b6750827f1683a87",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p3.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p3.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "17ebb5cf2e7c2fc1256664ec1fd5b41452b766c5e413342508ef36d1e0143f64",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p3.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p3.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "fc8297b7353cf537d188f528248078ff4b52ee83ba2bd871e23c8f28f0c33096",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p4.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p4.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "49e2cc4d04e3fed9a6197cb1648507a6089cac7d495a8ebdf7a6fd1deef025f9",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p4.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p4.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "b255081b8ff38ac6451211e0bbdc39d399854ef3eac467ddcccb28319986b793",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p5-p11a.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p5-p11a.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "717ffe635cfce47f825d8e0b2fb40108c7f15ecfdaf9ba5001873e105adc17ea",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p5-p11a.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p5-p11a.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "db57326798a4738d7b7029c1628dbb38b88f0254b3e9e5f38edd519be5df8997",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p8.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p8.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "a9ca71a5ffb382978c631a195c32c17bf3c58773ed6dad818b0cd3456d576b65",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p8.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p8.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "8a08ae1a02f61bb32b56452d218017c1e01965e097f93962971d9ffd1c5d8b05",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p9.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p9.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "10198dc28c8719a9e668c0146190d33418ccbf7956b468ced6cd4bbd0a96c762",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p9.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__abp-p9.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "152082bafaf8541da88d79630b54ba36957f368effd1b1c3e8db92a8059f480e",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__conductor-reset.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__conductor-reset.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "75d0ac4f642e501f5d9d235bd97bfb15ed4d7971c76fdaf6b2a93380daed317a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__conductor-reset.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__conductor-reset.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "3f2b5569f1252efabf921779e8f5c114634516fe50704e86e2a9a455cd82bd1a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__place-london-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__place-london-start.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "cf806c83345293cf7fc1e3cf4e38af18f7b26fec6b968d43d6578f1c16b984e3",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__place-london-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__place-london-start.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "238de838506ff33f2b45670845a7b94b062bc6ebac522930ceb25d55b3b62d15",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__s9-retire-keys.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__s9-retire-keys.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "767809f7df532f4571bea7e155dfb216fe6d7c6a552805cca56aa0630ab5efb3",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__s9-retire-keys.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__s9-retire-keys.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "996940eadd8eb4e9601ecdba90e8aff79547db727113ac80d6f90807a823f631",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__social-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__social-start.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "69619da33e871408d7abd6bfcfd5c83ca5990ce6a31e74ef9ab0184568a47e13",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__social-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__social-start.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "998ad91db99fbb0d0b9ef63c336c94cabd73cad064b04a2bb4373f865a3398f6",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__strikes-site.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__strikes-site.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "8ea7a35a4205644ba48e9bfbf6d582959121d9e323a1f8261d1bab411b868eeb",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-26__strikes-site.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-26__strikes-site.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "e3ba7fd5c10f1e64a0438c414e06ec05584b0fec6b82e25d97df2263a96096bb",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-27__dinis-four-actions.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-27__dinis-four-actions.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "95aaefc430e47e4cf0326cb468a494f4cc4cbce53e1d6eba8935c11ea863d7a0",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-27__dinis-four-actions.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-27__dinis-four-actions.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "88c67d3ff9b4b86d74670e5a16fc83cdc4e56c3e56ac7c04592d7d53c1709b6c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-27__human-provenance-admin-crm.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-27__human-provenance-admin-crm.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "46b7ca117d2838fce9de5cb07e38de333068f1a6723779ce5d0f193ae6f75b1d",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-27__human-provenance-admin-crm.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-27__human-provenance-admin-crm.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "4473084f843c2d68a7458c4f64701737568ec82f76276a12ab8df143773cc91b",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-27__news-data-pr1-merge.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-27__news-data-pr1-merge.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "1540a59fbc9d5faf8884256ad268d0e53c410b58a5ffd365f189dee1754d1c92",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-27__news-data-pr1-merge.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-27__news-data-pr1-merge.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "53e368bfbff29551b2650e5ac71efe73ca7902ffd9b9b6ac1d904887ffcf7f8e",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-27__place-london-strikes-session.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-27__place-london-strikes-session.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "8eed62a3722ea43843c124678dab1c2463b998aa04d6cc4daabd51712c6450a5",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-27__place-london-strikes-session.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-27__place-london-strikes-session.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "0ee35bde3ead05b8bf0e0b7baa0b0af3721485cbceea9e030b8916479b765c0c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-27__strikes-site-publish.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-27__strikes-site-publish.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "05cf6a6a5a0f1e3f389e1c6fd1fb55f7f00d5e024c4a87b5247bfa25dfaaf911",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-11-27__strikes-site-publish.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-11-27__strikes-site-publish.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "afc93ea814aaeeaf792579fa5ff638e306959bba478c0cb0481f8179d503a65e",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__cells-homepage-video-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__cells-homepage-video-start.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "1604139fbe9b5db448f733ef756d65da3bf8b2fdff7fc788032b17d12a6b3b65",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__cells-homepage-video-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__cells-homepage-video-start.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "2d0eaba7bc0bdc3e1510cbcab7fb057a7b34b42fdb324629cb42017d9b47601c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__homepage-cell-direction.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__homepage-cell-direction.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "0978e04efac55e538e8df086d7199c918a1b3466ec2660e9a7f8c0762949d596",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__homepage-cell-direction.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__homepage-cell-direction.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d3d71d3b960b758b27216f5b2065a000fa9e926c62ababb249468c8a72303a67",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__london-cell-words.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__london-cell-words.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "86a164e44a460fb6ca797d64fc0f8478be111e14b7535b672d426e49b62a703b",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__london-cell-words.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__london-cell-words.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "bd26b15a6ba33c4b3f164460106ed21c000657bc847c699b500bb9bd163dfc18",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__london-start-and-news-london.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__london-start-and-news-london.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "66326ab7e94a0442999820ff950078f07f2427cabf06d63669c7836196ac6b6a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__london-start-and-news-london.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__london-start-and-news-london.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "1329ef077bd1980d5ff08881f992cd2c7cf72f10aefba4dec396c509c4f1ea06",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__observability-role-holder.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__observability-role-holder.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "b8ba05aa2ff92cd5067ba4446c2429249cd41d3944c34ebfecd5797223e7a757",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__observability-role-holder.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__observability-role-holder.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "5b8c029039913f134222516ab0e92706a157781b362e5936720197a3ae5fe7ff",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__place-london-continue.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__place-london-continue.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "8f6c7ae36ddba376e935101400b217d0b7dac6d0dc043ac030028d77fc115d1b",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__place-london-continue.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__place-london-continue.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "e9c6e3d3314f3ce4e039f5ec1c6dd3821dac49b8712caffbcae339a3116fad94",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__places-cells-and-admin.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__places-cells-and-admin.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "e6733da90b228a83b3b288201633ddd76bec1840fe0e402134594d2b310d4c3f",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__places-cells-and-admin.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__places-cells-and-admin.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d621ae716961e611a19e68ef710bf6c3ddd78c1dbc41824900eedc66a5085ed8",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__places-loule-faro-lisboa-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__places-loule-faro-lisboa-start.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "fb6e804f05227c40fa2881cfac1e9a767daebe97810df3ad7ae3f22b009a0e87",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__places-loule-faro-lisboa-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__places-loule-faro-lisboa-start.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "6ece6fcaeb49cceccbf91c31e6acfddefd0bf58f5269c9cd51791b2e78feef91",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__social-promptugal-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__social-promptugal-start.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "82ee78127e7957dc2d3d8d5205f2d2303b549d8c2b02e3d65568cb96249259f4",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-01__social-promptugal-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-01__social-promptugal-start.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "2ab281fa8ecc7adcbbe0fad4e27bc40044f2527c171e374f7e3aef298c297865",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__editor-in-chief-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__editor-in-chief-start.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "dab3d784c4fb869a6270183a7d8ef0c44c8a977a863e7ece99104be198367295",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__editor-in-chief-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__editor-in-chief-start.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "f886380fe05a5f9db82b72723bfb1c978b5aba43b3c72cbb717d8f6ad041b872",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__homepage-recycle-and-refresh.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__homepage-recycle-and-refresh.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "6ae897a3908f0f11dd34660d4817c4c06d88988d8855bee709c2ffb2f7762fe4",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__homepage-recycle-and-refresh.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__homepage-recycle-and-refresh.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "ed4e83b980f02daf8c79b6ef9908e4e2cd9a28607e03def92eafbcd6e5a1667c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__reader-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__reader-start.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "2455e363e764e999b51b677bf094f7a6f05f023dce11d80d54ee887de460d3fe",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__reader-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__reader-start.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "c948e65ac502ece6a5ac845decbdc25f50b15e19c3ca1436783b16678ad385f2",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__realtime-mode-direction.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__realtime-mode-direction.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "bcc580ce77db33b7c7076c2ff21e65029d2b179b5963509aa0d0dd67307fb6fd",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__realtime-mode-direction.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__realtime-mode-direction.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d04f78194c411e4a3794047ff0dac6a5d1c29d33ace06ecd6faa9115d7320708",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__region-leads-algarve-lvt-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__region-leads-algarve-lvt-start.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "68e92f25f07ce66b1ad62b4e0d2606fc37880693d26356c7fafc00efc85cfec0",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__region-leads-algarve-lvt-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__region-leads-algarve-lvt-start.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "1896f75d5f236d1722692576f2bb6827c4c430031b170be422d6b9604eadbe9a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__search-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__search-start.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "85ab0c6060741048a7931eb1328ff49b6afb58642fcb7628e77ff2990a1cc8d2",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__search-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__search-start.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "476cbd201bdaf6437ff0d3003fab34d39fa1bb7d0374255de10042d0570cbcc2",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__site-agent-role.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__site-agent-role.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "5610402cf135211e52343ea2396cb4a932d356be46fb40af98a166275c3a0c16",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__site-agent-role.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__site-agent-role.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d5b2976f9d7a690bd290edb706264c261222303f8438482098f885d6ab395ab5",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__site-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__site-start.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "6203c800677d81fe54c3c3aa136fefc854e5637c8a79148b57f4ec54d47b9628",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__site-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__site-start.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "3c76839991aae2646bbc49fd9e706e71c6b7dea1ef229dff69a17ece290f80ba",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__sourced-local-news-mode.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__sourced-local-news-mode.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "f03041c027ad07c1dada5bab702473ad2d1514058fcecf829fad87832e75a307",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-02__sourced-local-news-mode.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-02__sourced-local-news-mode.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "460ff4eae76fa14503bc069f165faa9d7eb167ff5c8e1c2754f5c76bbc4cea94",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p51-seed-commits.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p51-seed-commits.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "18a0b8b3b89011af0f274aec48146d2b464b5b76b91e0b4cd42d3523c3334c2c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p51-seed-commits.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p51-seed-commits.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "0d9ed6cff6628c0350dfe95d6019e6f893524dbb399569a4092bd8f840c00bd1",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p54-key-custody.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p54-key-custody.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "9f8a0434268265fef222ce3330bf068e6b95bfd779e33614fd15c4ebdd5e5095",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p54-key-custody.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p54-key-custody.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "0d51b6039b5a498e8b6ea2902cd49797230ee80070b5728a964b6e9937791157",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p55-squad-pins.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p55-squad-pins.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "a2d0254728e40c38e6ead73b6f3ed62a04a000f8284a66967e55f7bb327910bc",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p55-squad-pins.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p55-squad-pins.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "1dd6606f2b90c94bb53ade1843c3c70e72e8403f70298c45bfa296a6b516f888",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p66-back-office.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p66-back-office.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "755b8ad2e8a68c79869f61b154875341228628ccd5ec13fcfeeb540a5e198101",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p66-back-office.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-p66-back-office.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "b155a46f0027e6e01fa8f991758493e240e4340bab88392176aa43bac51b69dc",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-second-scouts-named.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-second-scouts-named.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "e57cb9a4dc917bf07b88b425241ffc426f6a19bcab660760f3f0d14cc2407140",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-second-scouts-named.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-second-scouts-named.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "14c075968fad4194908a301c3787670101798cd45028fc9f489584d2f7dab0bb",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-wikipedia-wikidata-apis.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-wikipedia-wikidata-apis.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "02d723102fcb8c9ea2193ab9567a564fdb982f302ec33f3b192ba8c08f6ef369",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-wikipedia-wikidata-apis.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-wikipedia-wikidata-apis.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "2afdb34ca4778eb0a746cd52cf3426c38247fb055c6d672e2f44b114e6ece299",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-yes-the-others.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-yes-the-others.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "c096b2ba3d2189e43338f74cfe1774a38b1be84be1e313078dfedcce747c407e",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-yes-the-others.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__abp-yes-the-others.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d01093cd2f96a5d83f21ad63a4c897944a8583eb4f4de292b0d964ce127bffd9",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__accept-key-commit-85737e5.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__accept-key-commit-85737e5.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "1f8175397fb5e1d63c0f5b4a4aad545e481d87a50b1c2a672815604df0560f70",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__accept-key-commit-85737e5.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__accept-key-commit-85737e5.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "badefd6966b68da827213be8508e227809a53a3fcd9b75b89c610f4f7dba030d",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__accept-key-commit-d428ade.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__accept-key-commit-d428ade.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "8bc28e829ef913d50082500ff081c5a824052fd8bd0a15a13d3c5302f99b0f7e",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__accept-key-commit-d428ade.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__accept-key-commit-d428ade.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "8d845cb2fbc980df16e7471f187b3295e4a6434aa6a9552d7e46a3b22324d00b",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__agents-report-to-maestro.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__agents-report-to-maestro.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "bf3e9bdd7009e80dafacb51b4f2e04e63d7960f53c5ee264a47e904659985ad1",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__agents-report-to-maestro.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__agents-report-to-maestro.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "c81e8d82dcd7492e4378e45dc0c0b0daf00361d5894bebe902413153d1ed0366",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__back-office-split-and-seeding.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__back-office-split-and-seeding.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "91b9f65c33f04d607deab90d5a027a291ccf7c744da93a29364559e31390cc3b",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__back-office-split-and-seeding.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__back-office-split-and-seeding.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "6ce9afe27bdc75f1c5086aa37774149ed289d2a510db8ae07fa2f6bab649a793",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__blackhat-eu-london-task.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__blackhat-eu-london-task.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "91b7ee741f2a4878d4b304a0ef4dbe0bea11138c3eff3a5d9c33ec343e08703a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__blackhat-eu-london-task.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__blackhat-eu-london-task.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d6ca9767b67f79aa8f910f1d9d3079c0f7ce79b3ee77942f608a43c5324e11d9",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-angle-london.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-angle-london.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "6bdad69abe610700f9b32e7b7e80fb66f248ec03a2d4c24d2613e7d0bd052b89",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-angle-london.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-angle-london.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "3545e7570866e7bb56e9151a449534388ba9ec43cdd1670de6cabbda9cf1b071",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-data-to-public-vault.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-data-to-public-vault.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "17d02ef15c6325d2c631ab937f3464bbeb59ad2274a4497847b03aed23082680",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-data-to-public-vault.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-data-to-public-vault.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "81626e2e87f3681bf1db2784d295178980520d9201fef54d50f89bf1c3acf2c3",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-restart-london-reader.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-restart-london-reader.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "2857ff35e3bf10c4d5fb2ae11bb2507dd2a822883c711139d81d76d0b0a98fea",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-restart-london-reader.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-restart-london-reader.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "9326504d008fa78ee844fe0524cc0c8ba6e4a84f5a7d63b29b7e4d928e529858",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-stories-site-choices.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-stories-site-choices.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "4c445658c9e7e4ffda987cb98e2d1a20d028de15c8ae1cee967e625457f20dd8",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-stories-site-choices.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__cyber-stories-site-choices.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "5ba06d53afdc37be478e62b018fd7a39266701aed79b69ee37708d0268fd5f9a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__dados-gov-pt-data-in-vaults.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__dados-gov-pt-data-in-vaults.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "fa9ab882a386f83ec8837cb285a4ce2b2efae08cb17f980b118d830e25351740",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__dados-gov-pt-data-in-vaults.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__dados-gov-pt-data-in-vaults.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "0bb9dc4a38184cdc8d8664694cbedb352c36206fce168b97a928e973345374c3",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__dados-gov-pt-use.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__dados-gov-pt-use.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "07021ecc1ce59641f51967f86d4e51b5368844c50abb051ec88edc6ba3b2e3f3",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__dados-gov-pt-use.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__dados-gov-pt-use.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d965e45f14e8ea7d0411437b4f8dcb7f6be6bfa90462d8438ea61b24e1b63f33",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__data-vault-and-our-articles.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__data-vault-and-our-articles.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "afdb6531bd6c8ff7a95a3782404fb42d4e8e51b8587b9a8a0a61c936401e9fdb",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__data-vault-and-our-articles.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__data-vault-and-our-articles.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "934f5077b6a2793496e3564729ebbf743f9cb7d02f6bc03fe4a2f73ecc0540e7",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__decisions-6-decides.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__decisions-6-decides.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "c16222d1bcdf3b0b872a942e715a970e83028cd212a1157ef6a7e2679da4395c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__decisions-6-decides.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__decisions-6-decides.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "3f02f247b9010768adb6d75549e4e77f0d2a3ee790ff55c4abc4078e42ceb047",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__facts-own-words.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__facts-own-words.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "b2d55e28fead07dc3fdb30dcc025474b651eafa3f98f23b5c65753b1e2a694c1",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__facts-own-words.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__facts-own-words.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "17e8b65e18e2b9a734eeff0dbf3059f8fe7b73acfca4a0973a22ea94714bf9f3",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__iac-59-60-61-by-decisions.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__iac-59-60-61-by-decisions.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "96bd7c1a9ecba9b70ce080e5a6f8a7600bde1d42c5f8b4dba80ddee40cc9ff41",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__iac-59-60-61-by-decisions.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__iac-59-60-61-by-decisions.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "59e644ccb16239516fd3fa5890b43d052cb544b52d15804a536dcbf7bac3b46e",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__ios-developer-account-f.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__ios-developer-account-f.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "9e95874ccd355a3373e7c58bed5ba1834229bc2e195b994a7eb19b48f25a31ef",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__ios-developer-account-f.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__ios-developer-account-f.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "b4385246afccd9fedcc1cbbcea9969405668e3238839300fa12bf4db6e297f47",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__journalist-content-repo.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__journalist-content-repo.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "cb7da1801e10bfa5877afa7a0a2d74c48ae1b0183f9be056233968964338722c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__journalist-content-repo.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__journalist-content-repo.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "38d80e48a8e8f5138bc08ba3e89e2eabab6c437cb205d41905007aecdd9300e4",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__knowledge-cell-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__knowledge-cell-start.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d909b3e90c61173c6181cd162620f37c3f1ed623d31edde6ac7b1c702cb9e038",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__knowledge-cell-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__knowledge-cell-start.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "e83f57633236703db7ce102622623c4e4fb29a12802d84889153855c6ed323cd",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__library-in-place.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__library-in-place.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "a1cfcb8781c159e2c80a0df94ce5b2519f7ceb45e2b52b25ef0ffdff283f5e6a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__library-in-place.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__library-in-place.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "81db759392b99b10f3e09fa7a4c6028e72e7df814136ea18369f3ec93b53dead",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__library-websummit-edition.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__library-websummit-edition.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "347a62d5e0bd66575e39630fab4f33ba9be1d0ab5cc2e4676d3433e3feb45182",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__library-websummit-edition.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__library-websummit-edition.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "889db7f9144a1ac750fbf5421d55d7c4fa494cf6848251f2d10e599fcdec0e21",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__licence-rule-and-source-of-data.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__licence-rule-and-source-of-data.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "33f4bbdf1cfdaee5a1c3146425069ccf135ef9182cdbf931def7130e08adeaf6",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__licence-rule-and-source-of-data.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__licence-rule-and-source-of-data.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "811ffcdcb0ea2ad84632730d6c16b200e68f747041aecbb1e67cde68bb11dabf",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__london-paused.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__london-paused.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "23abfdcc1f9555a28300442c410fdc4eb1c964e1abd3cc58104d9d0a154b19e5",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__london-paused.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__london-paused.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "091e69124cd8f0efbda821383aead848da11c31e0d3e2b144d0e063cf5fb325f",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__maestro-claude-6-own-site.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__maestro-claude-6-own-site.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "988bf4ca6256642174e479956554a841b6b720f231e637f1fa4ae482ed4825a8",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__maestro-claude-6-own-site.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__maestro-claude-6-own-site.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "3035133b2386ea1cdefba144afcefa5973d973dcf042ebaa517368364de0660d",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__maestro-eleventh-session.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__maestro-eleventh-session.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "070f57c7c8539e947c2aeab6fe93ba25e8239aa5aa4ef136c3c7e548c414b6c0",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__maestro-eleventh-session.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__maestro-eleventh-session.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "52970d451234f1d98b17a6298d546c3d4482ca5c64702c8902bbc42922975edd",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__more-scouts-and-rights-helpers.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__more-scouts-and-rights-helpers.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "1a1ad302f69e3ee510873ad220fb791c9235ca486e4727d4312ac577d523a1fc",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__more-scouts-and-rights-helpers.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__more-scouts-and-rights-helpers.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "15352cf65c5cd1f8682a2651fe0ac21d8661d0616c95979855e843c1e4812fc0",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__new-library-refactor.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__new-library-refactor.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "298f8eb8d5b1f3a310010ec2f4c7f13957ccb08e0dc77b26eaffd63d49c7ae26",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__new-library-refactor.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__new-library-refactor.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "f8d1c7b690bc30eb86925c5b5bac51629144ac9626bb0fdd19d79c710df19224",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__newsroom-dev-reset-52b9e36.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__newsroom-dev-reset-52b9e36.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "1fe5f08476c3696a0e508d3caf0391d652602a9a503ad6a1bce8a40757cf554a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__newsroom-dev-reset-52b9e36.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__newsroom-dev-reset-52b9e36.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "45e375e38793655e1c84fcad8fdfaff8dca6bc522dcd0bcbba7ed37cacedff81",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__official-sources-wikidata-vault.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__official-sources-wikidata-vault.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d05faddd6bc217316ba41885e241c65c3a8a22d79a3322cafe3a6be42c00ce6b",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__official-sources-wikidata-vault.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__official-sources-wikidata-vault.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d40cc001ee1272c1034546df51e8110cb4709a59730f09081c7410b3117f3645",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__p55-p56-website-publishing.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__p55-p56-website-publishing.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "4c43c3f328f6890ea8f9c19bc059165fa86c5ebab8060944b6e7d5f8d6d4e539",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__p55-p56-website-publishing.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__p55-p56-website-publishing.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "8f3ca85381a99eb8d11b1a0d9343d16124d867a55638179ca23e78ef8c6150a2",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__p70-policy-version-from-website.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__p70-policy-version-from-website.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "e70d1851ff37dd385493e717cd171d1aa31492780f66a4715ea02af425490631",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__p70-policy-version-from-website.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__p70-policy-version-from-website.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "39d6cd80bcbbd43de1eff1c147470af926a9ce171c321242d85dc092f706803b",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__p71-parked-p72-yes-keys-blockers.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__p71-parked-p72-yes-keys-blockers.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d2d905e57a149d2e17f5cb5fa443658065fa25a7ec8760614299db2930b5c766",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__p71-parked-p72-yes-keys-blockers.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__p71-parked-p72-yes-keys-blockers.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "a4833d678e0803fcb8ce85613dc43846a3ecdd7b41139ab379b9154ac83104b8",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__promptugal-news-move-to-new-site.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__promptugal-news-move-to-new-site.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "cfff7e6236a5addaf7751d94dac2d6508d639f51bf26d46bf22de657d974c2f9",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__promptugal-news-move-to-new-site.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__promptugal-news-move-to-new-site.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "fb3a769efcd39cfd04128eb1c1b0674a5ec8a3929a2c9a5a385cd2043873b44d",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__reader-public-vault-once-then-updates.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__reader-public-vault-once-then-updates.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "8d44f259e246bea203d5664ed63de6a8f9572dd30f9f4060c3b6ded377376550",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__reader-public-vault-once-then-updates.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__reader-public-vault-once-then-updates.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "255d22a68ddb5a04c45927fae40333f4a513fec553e0a42e8bbec696e2307e44",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__route-through-decisions.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__route-through-decisions.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "efa39d71030052009ae7427ca77438256c4a8352e94cfb640fe437b15dc6576a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__route-through-decisions.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__route-through-decisions.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "b53b9aa24093c8fea4c3a75181c7c22cbd5c5d2798a489a4f7ce5b6aae51f951",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-cyber-certeu-read.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-cyber-certeu-read.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "ccf2201dd16049c6f462fd2a738f4a24f466efe0308af5e56d621cdca3fc928a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-cyber-certeu-read.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-cyber-certeu-read.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "5acc8d5cffee5ba55f9a8f53171a0cc471b92a0cd28edcc42cc580764b1b8191",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-cyber-ncsc-read.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-cyber-ncsc-read.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "68c5be317a2bfc0296a12109636794e780e729d58a67813287c9af5be2970611",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-cyber-ncsc-read.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-cyber-ncsc-read.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d3eac8efc220ff15ef9c13d9ecde3b4c0a1b90503654c6397f7fa1a951e7448a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p73-cyber-listing-reads.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p73-cyber-listing-reads.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "4634323422a6c73add3665e32f9556dcaa1d3e19cc203cc5387b2ba5270863ee",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p73-cyber-listing-reads.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p73-cyber-listing-reads.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "e89579079ca50800975fcc25888a367006244533ae4292e1879821f31e62535c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p76-ncsc-listing-redirect.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p76-ncsc-listing-redirect.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "e3d4035ab47c3f0a0be5e648813039aa06a6af6f683633c5ef3ac4d9e36143e0",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p76-ncsc-listing-redirect.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p76-ncsc-listing-redirect.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "aa14033f379d722b99e29ae1b70a1205c5157c252dfc0c72ec2d9d6ea779c1cc",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p80-same-host-redirect.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p80-same-host-redirect.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "c8f0c3905b21a14afeacb55872d6e9030fcb6f4a962dc7cf20e918691beaa75c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p80-same-host-redirect.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p80-same-host-redirect.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "8e3658f1d7f9992f1c07384c26e3b6547804083b4b4219b9681c64eea77cafe2",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p81-cyber-feeds.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p81-cyber-feeds.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "ca0a2a62054c2e4a2053412a25fb786863db4fad6dd3d0ea7d492ab050574f0e",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p81-cyber-feeds.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p81-cyber-feeds.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "32d8a5962a9a13413437125d19f8f2f6501ebd8fe65985954513129835986466",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p82-cyber-item-pages.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p82-cyber-item-pages.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "f7f385c55ac237e65b924d1118a4ad0009025a169a5fba8f48577eace6f6979d",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p82-cyber-item-pages.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p82-cyber-item-pages.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "51818f7ab1a7e00c929f12ae1b0e85d504898c9b2a0adead15da94344dddc7a9",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p82a-certeu-footer.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p82a-certeu-footer.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "06280675f11a9c87cdfca7d7bc45ae63c33133eb257ef8b6d515ff28e2b20fb0",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p82a-certeu-footer.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__s3-p82a-certeu-footer.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "a9c671492edfcd8ba0482f6934320ebfdace1c4ec983315abaae39015bde1e4d",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__site-v2-and-cells-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__site-v2-and-cells-start.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "5c59160d298d9093cedd1d7bf8cc196e6e1df6ddad7344a354188982ea8559cb",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__site-v2-and-cells-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__site-v2-and-cells-start.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "cfa869337c68e4dae230f313335c1116bfb24a4fc8aabc89bba5a395a5a833c6",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__source-archive-and-licence-rule.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__source-archive-and-licence-rule.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d3dfb18b51dd2182a3fcd0495863e89f193f0f01f617733e058197edbffc6a1f",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__source-archive-and-licence-rule.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__source-archive-and-licence-rule.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "1516903756c2fb94cb14680c8c3493290c4689c46fc8a5b7d33baabaf3adecd4",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__sources-dev-push-11-commits.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__sources-dev-push-11-commits.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "7c262ee385819e79f6d088744c5655d880d9ef3c41f7340a8cdb20a298d64d9f",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__sources-dev-push-11-commits.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__sources-dev-push-11-commits.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "55113890fd3654f32b8dcd314af7e092302499bc1e0b5ffc3fb123ece4bf60a4",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__sources-dev-reset-and-reseed.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__sources-dev-reset-and-reseed.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d956c38da95a19c1cf6dd79c11160097cace15f8b154a33f025a165620c8826f",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__sources-dev-reset-and-reseed.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__sources-dev-reset-and-reseed.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d7308f3b747c1c837a559eeda883d038e071f54a995d7668f1e50639e842676e",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__sources-homepage-scouts.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__sources-homepage-scouts.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "3385a7f88fddbc5936481e71e9142429a822cf193a7136fe0cc7254993da3a91",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__sources-homepage-scouts.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__sources-homepage-scouts.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "ba347ae8674eec0228b559b67ef994dc959aa9596a8bfbd9554b8d0b84e3e408",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__squads-named-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__squads-named-start.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "af29ef42e6bee10c128125110b6a2040c831967bceea9f8e748503f211b15804",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__squads-named-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__squads-named-start.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "b20bc1b82e8d64f7ae1d1e6384aef26650b1fb6c96ec3f876b489105e1913e8e",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__standing-rule-s3.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__standing-rule-s3.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "fba5d6fd7669f7e4214eeeb73d84f7eede3cd9bf569f75a0a574e59c3277dde0",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__standing-rule-s3.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__standing-rule-s3.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "6eccbd236ce34acc1b1c312aa455b726b567d86e3f09c06189d8c26f38b60a38",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__the-library.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__the-library.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "ccc1d4e7eb45802f26aa0a99088c14b42db422ca5c99af309656f2445e222704",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__the-library.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__the-library.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d4b69cb4b57231341011a28c085ab6619ef9292a2b50a6a1b0c48591ee055850",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__vault-deleted-public-only.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__vault-deleted-public-only.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "e11590a2f25be71d20fac99d3e9b2756c37950f6648684e504696ee0a530f30d",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__vault-deleted-public-only.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__vault-deleted-public-only.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "c0b9de7daa6401b23cce9903ba248c92aa4e5437885dcfed936db246891f3482",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__vault-key-custody.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__vault-key-custody.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "df8b5a0fb7194e511143f63513bf89a8439e3c86ea13038828b5fdd4198c90dd",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__vault-key-custody.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__vault-key-custody.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "7e364dad3401cb70ef587ac9f13c424a9cb4f39063312f8127770892133e6981",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__wakes-moved-and-blockers-with-decisions.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__wakes-moved-and-blockers-with-decisions.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "3da8d3d82436aadd0fc440659bbbcb4bd68f9bdf42966c9a7137c759eb03137d",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__wakes-moved-and-blockers-with-decisions.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__wakes-moved-and-blockers-with-decisions.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "ae8b08eeb8e6a17afc1f6e1eef24b20508d83a4667c65e31560278e4bfbf4996",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__wikimedia-polite-updates.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__wikimedia-polite-updates.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "e65fbf55a06641242fa11a1533e8d99635a92d52d1513e40acee5364bf5acf20",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__wikimedia-polite-updates.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__wikimedia-polite-updates.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "30184d163cc725525c13c10ab9e6732ff4af95861521a6c9c24f8846fca85673",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__youtube-api-key-steps.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__youtube-api-key-steps.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "dc8bf6a860d719276c942ce898bd2cca84e68b639848903f9d6a9cdb2a9beddc",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-03__youtube-api-key-steps.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-03__youtube-api-key-steps.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "861561d118dc97d90863c9cdbdd9bfa9be6a59c7c58f39dc5f9bc4cf0fd0b448",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__archive-dados-collection-and-data-first.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__archive-dados-collection-and-data-first.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "5a8412534ea39aa4ca6349e8686d864ae2d287ce7ed6b3546434d490d133b4d0",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__archive-dados-collection-and-data-first.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__archive-dados-collection-and-data-first.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d7357435698f106764bf9edaa0831f538460e73bd67e1951f57d7d86fd1c3d95",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__collection-signing-fix.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__collection-signing-fix.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "22e0da8de210ef712420e088d748c764f466580ac6e7d1f6fe9bb2839913696c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__collection-signing-fix.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__collection-signing-fix.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "cc891c84a1b11556e6fd100f0d937f3988d23ece4fadf693d6cdd1377318bb87",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__debrief-decks-and-maestro-nudges.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__debrief-decks-and-maestro-nudges.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "ad0dc69cd4c85011d1f79177e08f9a76d1dcb68f91d3329c48c2e7ef52b6945f",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__debrief-decks-and-maestro-nudges.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__debrief-decks-and-maestro-nudges.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "dabb9724f7b4339190cc0d1a69796a7043b122634b203588652b2676476b20fc",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__fringe-closed-and-twelfth-maestro.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__fringe-closed-and-twelfth-maestro.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "f202219c610eafe5163699e1af143b3043118a6b78545724e5221ac327d8eb11",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__fringe-closed-and-twelfth-maestro.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__fringe-closed-and-twelfth-maestro.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "c51730da1d22fd81a387020f87d127d26bb9eafe926206bbd7b36cce26365f8a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__homepage-v2-proper-newsroom.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__homepage-v2-proper-newsroom.json",
+   "source_commit": "ec247377c012724561eb58dc88c97a16c84dfefb",
+   "sha256": "14c3ecf3085609ef91a76168ecd9b6913c8602c648d2c792be715f2ec44fb10c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__homepage-v2-proper-newsroom.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__homepage-v2-proper-newsroom.json.sig",
+   "source_commit": "ec247377c012724561eb58dc88c97a16c84dfefb",
+   "sha256": "97bcb58b0add23029357ace9f8e1d54d2f5d7bdcb47189d17ce4765e2c57086e",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__iac-64-fringe-signers-ruleset.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__iac-64-fringe-signers-ruleset.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "2c143857d1e2388bc497ccb508ced80c24903fd2c7292b0a4a09b8b0ec332e14",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__iac-64-fringe-signers-ruleset.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__iac-64-fringe-signers-ruleset.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "ccde060878a6c354b9ccff85dc16368fadfebac0499c99053ef7896ceec2c71f",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__lock-promptugal-news-subdomains.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__lock-promptugal-news-subdomains.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "d8fdbaef4133bc1ab674cb0a40159509b2a8e27521ad7dd74e42936a22974906",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__lock-promptugal-news-subdomains.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__lock-promptugal-news-subdomains.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "6ace41d0f96f9aa21e38e4a2f4435e87b417e7665fd7a6c3c0ec5fd609cce280",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__obs-js-pinning.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__obs-js-pinning.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "b4f5f09625bdfcc35d76feaf5049984ab5b7967fb13bfc2c6a4c5b5f06da6602",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__obs-js-pinning.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__obs-js-pinning.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "ba9f0626668ac4ff639a86c5723c4deb7148856d296033a7e40cf6434a2e5696",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__old-websumit-article-urls.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__old-websumit-article-urls.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "65886952297ff90754a0bd0985418e88686d26fcaa3dd672ca4cfaccf995c9b0",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__old-websumit-article-urls.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__old-websumit-article-urls.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "458db8a0b295feca0e8e9e8e5365b9d43601b1e4b525fb74e7a6932a704c7b71",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__p61-part2-library-seed.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__p61-part2-library-seed.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "db7752b23b6f32457198b167939de78e32075cfc1ea4203c28188d753285545f",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__p61-part2-library-seed.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__p61-part2-library-seed.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "ef6123bcde02c4bd2bf89acd90d9c962a6ca9d13b7c3d244a1647c65c9e9f5c8",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__p83-dados-past-disallow.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__p83-dados-past-disallow.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "73cf2c379fff450e57a610ba536e601773d81cc1d518b6b430e1d0b26bc54675",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__p83-dados-past-disallow.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__p83-dados-past-disallow.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "954703abfb6b6edb8e6264cbab88eca8b52a914345e2e7464dfc18a5eb70954d",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__s3-data-chart-licence-captions.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__s3-data-chart-licence-captions.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "fcdd819fa1ccf35c28eafe912e29f0fbe244cab8b770e845ae05cd9533ad1e45",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__s3-data-chart-licence-captions.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__s3-data-chart-licence-captions.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "177367c981f45e03a06cd077c5d54c3b517f4531d0715d312d24f4c1172e4377",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__s3-data-mapping-pages.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__s3-data-mapping-pages.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "f51576db63c33f60269cc1b4502326f9111845076d7a1473972a76eda16e0867",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__s3-data-mapping-pages.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__s3-data-mapping-pages.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "a02e3a97beca434a1ca36878984399488b02754cf19cd17f40685b80614efc1c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__websumit-edition-pages-off.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__websumit-edition-pages-off.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "fd15353887f8c4f08c31acc2d5884f63d7c22c048f9a413857165ca04d331014",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-04__websumit-edition-pages-off.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-04__websumit-edition-pages-off.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "32462f587b3561399433d061768ce02870319f5aefb1dbcce782ccc2903ef471",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__abp-p77-p79-p84-library-abp-repo.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__abp-p77-p79-p84-library-abp-repo.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "2603c2e1ba83f027fb39cbaf89a3432ac0445f73577ac6fcb71db9dfe2c6ada0",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__abp-p77-p79-p84-library-abp-repo.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__abp-p77-p79-p84-library-abp-repo.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "f0796e9a59a89dafc493ff907be9c5d8a46fbaa362f95ad8ed7189171a74da66",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__home-banner-and-images-cell.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__home-banner-and-images-cell.json",
+   "source_commit": "6843bf413aca75a378a520dcc9b290e69ff73ccf",
+   "sha256": "f6b7cc4fa45d9c760cea0688ffff785038af8b516294940c4ea3da825cce16b5",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__home-banner-and-images-cell.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__home-banner-and-images-cell.json.sig",
+   "source_commit": "6843bf413aca75a378a520dcc9b290e69ff73ccf",
+   "sha256": "6ef7eeed4e2bff45ef31904a7f6176a55d95ea9d04bc52b892ac783f88e792f2",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__images-agilecell-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__images-agilecell-start.json",
+   "source_commit": "84e28c93603fd18b83415f52ffecb7e1560b90a4",
+   "sha256": "ffa6d3b1ba31f62807bf930e04c9c01dbb565dd080dde27126d0bec5b1000ca6",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__images-agilecell-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__images-agilecell-start.json.sig",
+   "source_commit": "84e28c93603fd18b83415f52ffecb7e1560b90a4",
+   "sha256": "ba99a3928b245972824f0053289bd530be001bc44953a3209a9a8b12b6d1eb21",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__images-genai-agent-start.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__images-genai-agent-start.json",
+   "source_commit": "922172130598cfded1bf0dcca7a7954c697f0414",
+   "sha256": "41246dcd4be93f0ed758e7e4f1bac2cfc19f4600b14e0e8e8b4053d17004e2b3",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__images-genai-agent-start.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__images-genai-agent-start.json.sig",
+   "source_commit": "922172130598cfded1bf0dcca7a7954c697f0414",
+   "sha256": "6af6db0e56cd3da1439d1884d93cb21d7fca1eb573c8b80dc0c2aba76e89a11e",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__images-s27-quote-approved.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__images-s27-quote-approved.json",
+   "source_commit": "6d37f0458e356dae56e6b994c0c62f59431a2125",
+   "sha256": "e432ecb2fd2a79c978e733f66bfea7520bc90f7753aba35f817c251afad2b3c8",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__images-s27-quote-approved.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__images-s27-quote-approved.json.sig",
+   "source_commit": "6d37f0458e356dae56e6b994c0c62f59431a2125",
+   "sha256": "001c44bba7aace3aed6745947d6d2ce2d83286cb55090abd58336eae8f745522",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__obs-js-keep-on-data.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__obs-js-keep-on-data.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "2afac703e7dd89d4180e04527de483696d696a59483e0517e62f580ff80baf9b",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__obs-js-keep-on-data.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__obs-js-keep-on-data.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "a7d659e060ad0be0881ba4e6aae0cf9002d70921effb3a23766cffe104206c39",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__porto-sensor-data-discussion.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__porto-sensor-data-discussion.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "2d4d40d2975909b23ea44489d5f0e23a3619f0fd2a332df1b07f2003d6dc4824",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__porto-sensor-data-discussion.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__porto-sensor-data-discussion.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "b53b9897d8375cdc856330bb2c801b9dc0947c400f5c8b4d445f0a09dfe9a9ed",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__raw-data-to-vaults.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__raw-data-to-vaults.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "30da564aa18353f7c3a4cb8b98522a516bf882971b77f058673ab81f8122185c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__raw-data-to-vaults.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__raw-data-to-vaults.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "97ebe3e92a8e217cf7eab2d3061fe069a9a1df81467840dcbfc7dbce585a4a41",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__vault-keys-held-by-maestro.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__vault-keys-held-by-maestro.json",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "bbada9084bbbb86a98059ec2a9be236b644781b5c29591024b3c86e64a3850a1",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-05__vault-keys-held-by-maestro.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-05__vault-keys-held-by-maestro.json.sig",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "0c63377f156bd6ea75fe1f7f37ce80d0cd0dd002c13e771d2575f6e3ceab7a8f",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-06__s3-data-wake-releases.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-06__s3-data-wake-releases.json",
+   "source_commit": "50ea8f68e501485772326793105db4435811c1a9",
+   "sha256": "ca849559050b44bd89068e494b9a3654f69123a44d13b777c1f0601628ddfaf6",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-06__s3-data-wake-releases.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-06__s3-data-wake-releases.json.sig",
+   "source_commit": "50ea8f68e501485772326793105db4435811c1a9",
+   "sha256": "d65d28d60d8b2fd559ecfaa4206a065b7c93cbfc7410824f018ff0a3aca09634",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__agent-homes-named-promptugal-agent.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__agent-homes-named-promptugal-agent.json",
+   "source_commit": "12107d5161967790b027d0d504fe7a65c9b92dad",
+   "sha256": "b9ec2f698b92b1577c728f936366ccb0f6f9a17a8c6829d8dc1302ba06e9f0d2",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__agent-homes-named-promptugal-agent.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__agent-homes-named-promptugal-agent.json.sig",
+   "source_commit": "12107d5161967790b027d0d504fe7a65c9b92dad",
+   "sha256": "2a8a76ae61e1140c958b1bd7112fa34770b9dc50e871a168d6cda0ed23e4d07f",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__cell-repos-and-licence-to-operate.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__cell-repos-and-licence-to-operate.json",
+   "source_commit": "206fffc3ef8f0fbd4607447ff3157ff5593da058",
+   "sha256": "f481c9932d18f4838fe9b4060405cbeb22dd73a8a3227ff76fe8a55c926dfab1",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__cell-repos-and-licence-to-operate.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__cell-repos-and-licence-to-operate.json.sig",
+   "source_commit": "206fffc3ef8f0fbd4607447ff3157ff5593da058",
+   "sha256": "7d42d697fdde85d5a262c19a8e85e6dfd9ddb8c2f00d9ceb3ceec600e14882ed",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__chatgpt-agent-repo-and-brief-withdrawn.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__chatgpt-agent-repo-and-brief-withdrawn.json",
+   "source_commit": "a91e8a160c1ba1fe66279192e366bfd5c0c1b000",
+   "sha256": "38cf805aa1f5c2497b942cb2408ffa327d0f75be49680a6042d839f64cd942fa",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__chatgpt-agent-repo-and-brief-withdrawn.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__chatgpt-agent-repo-and-brief-withdrawn.json.sig",
+   "source_commit": "a91e8a160c1ba1fe66279192e366bfd5c0c1b000",
+   "sha256": "518e04f3be4c4e22132c2caf4b31a6f0d5b041445354ce0b6f9de0b980be1a9b",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__chatgpt-wake-renames-newsroom-no-force-push.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__chatgpt-wake-renames-newsroom-no-force-push.json",
+   "source_commit": "a93dbc71ee7e4e89dc5c3c53cfc058c637f5a0de",
+   "sha256": "305c5e24c6e693ee8600cf96e8755222502b3ff24940ae9ad00b2c76489b7287",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__chatgpt-wake-renames-newsroom-no-force-push.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__chatgpt-wake-renames-newsroom-no-force-push.json.sig",
+   "source_commit": "a93dbc71ee7e4e89dc5c3c53cfc058c637f5a0de",
+   "sha256": "5d76a9687575ccafb70ae4ec159f065db67736ca2c5dd15fa3a6676df3a0665f",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__decisions-moves-to-promptugal-and-org-rule.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__decisions-moves-to-promptugal-and-org-rule.json",
+   "source_commit": "0326f266a01e36cd6a88571851fb697a472c6815",
+   "sha256": "211d26dcbd607af1cc5000341a1e0c91cda6fba9bfb6187525035b597bf18153",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__decisions-moves-to-promptugal-and-org-rule.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__decisions-moves-to-promptugal-and-org-rule.json.sig",
+   "source_commit": "0326f266a01e36cd6a88571851fb697a472c6815",
+   "sha256": "3a46ffab9e881645c75acdb74acdad7040585893d5bfa436818d0da88c6b85e5",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__images-repo-base-gov-fringe-cells.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__images-repo-base-gov-fringe-cells.json",
+   "source_commit": "758427a4ba8d306ea6434f2b073b12c24de17149",
+   "sha256": "d7c36fcd5ed966a128e44af8c16e3dd06072ffeb4bd3c2a5bec95d11cbfe8fde",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__images-repo-base-gov-fringe-cells.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__images-repo-base-gov-fringe-cells.json.sig",
+   "source_commit": "758427a4ba8d306ea6434f2b073b12c24de17149",
+   "sha256": "7ec5a1b64312b37ad5ef99d9a4eff68f3e2a1ba8eca6f6ced8c6a2d3091fcb8b",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__names-confirmed-iac-67-68-approved.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__names-confirmed-iac-67-68-approved.json",
+   "source_commit": "7dc34726812f30e560c89ebbf644c3a5a632f49d",
+   "sha256": "30f473ed35c9d2cd248e8cb12adca9fa901c5b7a2d39e6a7d3745b6431acc828",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__names-confirmed-iac-67-68-approved.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__names-confirmed-iac-67-68-approved.json.sig",
+   "source_commit": "7dc34726812f30e560c89ebbf644c3a5a632f49d",
+   "sha256": "dba0f4c22fc718d0bd016803ffae6552f7d56c35ba4b879cbb35a8053399ed33",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__names-inside-promptugal-org-and-read-only-maestro.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__names-inside-promptugal-org-and-read-only-maestro.json",
+   "source_commit": "11862fd373ba1246526a55e573b8d22d14b58e2a",
+   "sha256": "2a3a8b222dd4f52fa6b6f4e44dea77b4b2b00181757f77c52940a9df65785bd4",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__names-inside-promptugal-org-and-read-only-maestro.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__names-inside-promptugal-org-and-read-only-maestro.json.sig",
+   "source_commit": "11862fd373ba1246526a55e573b8d22d14b58e2a",
+   "sha256": "a09cb2d5104e7f63852183f22f35f0c64b1dabd4f3a722d59aa9e08bd0336982",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__rename-legacy-homes-cells-site-maestro-recycle.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__rename-legacy-homes-cells-site-maestro-recycle.json",
+   "source_commit": "e94c7c7ee3545cb6eba5ce4530db718a051ef2c6",
+   "sha256": "79ad82c65f8eb1772448d8804fd1f3f83fea659006275928f7a3aa999f7194ec",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__rename-legacy-homes-cells-site-maestro-recycle.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__rename-legacy-homes-cells-site-maestro-recycle.json.sig",
+   "source_commit": "e94c7c7ee3545cb6eba5ce4530db718a051ef2c6",
+   "sha256": "0e7b33228f0f748fde998a74f157d890c989cc79cafa3125a6f8a34d034ea09f",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__review-images-admin-section-and-vault.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__review-images-admin-section-and-vault.json",
+   "source_commit": "c93319cc43e8b1c249fc36a905ede3b2909e7c0c",
+   "sha256": "470834a263087e624745519d180301d061c42315674a0ed92e73988521cb6c07",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__review-images-admin-section-and-vault.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__review-images-admin-section-and-vault.json.sig",
+   "source_commit": "c93319cc43e8b1c249fc36a905ede3b2909e7c0c",
+   "sha256": "c2913920d18cd5b37e0cab8602d8c8c58c1daed5e9f24489c7246f894508029b",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-67-cell-homes.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-67-cell-homes.json",
+   "source_commit": "1635da6e0f0df1525c8cf1fd25e4830feb99e5c8",
+   "sha256": "5ef484de029dcd1ab72b593290724d9e6696dab8f8a12880c9e74ceef86ced79",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-67-cell-homes.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-67-cell-homes.json.sig",
+   "source_commit": "1635da6e0f0df1525c8cf1fd25e4830feb99e5c8",
+   "sha256": "d5d4b3ed59d77ab9197a537a504bb53a61c30e3564ddc510a1b3c083be72e3c9",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-68-rebased-head.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-68-rebased-head.json",
+   "source_commit": "81cba62b255d467bbb4d0a51a8778806cdbedd66",
+   "sha256": "3fc8b81ca7abe9a5c9bd5e86e3e60a0e5314d509eac3abcf5d7cea1d90634d7c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-68-rebased-head.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-68-rebased-head.json.sig",
+   "source_commit": "81cba62b255d467bbb4d0a51a8778806cdbedd66",
+   "sha256": "26e12cfd31a5418d03d0ec9c1122132c78d9cf40aba26b79941f3e3efea0234b",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-69-70-agent-homes.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-69-70-agent-homes.json",
+   "source_commit": "b90dd5ae29d8d1999e9ce6b23b7da48dba436782",
+   "sha256": "e2731bf4f47cf8b7c9502f416c9cd3453c0c10266cdd38106e8aba984df736ad",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-69-70-agent-homes.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-69-70-agent-homes.json.sig",
+   "source_commit": "b90dd5ae29d8d1999e9ce6b23b7da48dba436782",
+   "sha256": "851fefff007b7c1871848d83a8179f3d8f5570359a6efd8e4edddffd01409de2",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-69-chatgpt-home.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-69-chatgpt-home.json",
+   "source_commit": "c3f97434e2b1c976c659b9ad1f3e0bbc4f5105be",
+   "sha256": "49254b4ef3d78b05f851fde13ef23151b2458c07f92fbeffad1742b873d8f5e7",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-69-chatgpt-home.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-69-chatgpt-home.json.sig",
+   "source_commit": "c3f97434e2b1c976c659b9ad1f3e0bbc4f5105be",
+   "sha256": "ae2d8630f05127e78cad1e4f04d095ff9e2c280a7e848c1b99c3ed73b776a421",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-69-rebased-head.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-69-rebased-head.json",
+   "source_commit": "f3623212fbc1041ba94938c01489d1f274f5e91e",
+   "sha256": "2e7bd85114bf12463be1fc9b8f8c23d9239b0711118a2855d205b093c73f87c1",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-69-rebased-head.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__s3-iac-69-rebased-head.json.sig",
+   "source_commit": "f3623212fbc1041ba94938c01489d1f274f5e91e",
+   "sha256": "f9d3932e88b3d5e843053006746857776530a8a54e970167bc9bf2ea9f6c8a13",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__sovereignwebsite-access-removed.json",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__sovereignwebsite-access-removed.json",
+   "source_commit": "ac05ed5c8844810f7c7d7f3b9097f5939ddc8abc",
+   "sha256": "93668ffaf843691a37df0fdf7c66e3a1605255def68c04a54451ac46453b910c",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/records/2026-12-07__sovereignwebsite-access-removed.json.sig",
+   "source_path": "site/factory/dinis-cruz/account-f/records/2026-12-07__sovereignwebsite-access-removed.json.sig",
+   "source_commit": "ac05ed5c8844810f7c7d7f3b9097f5939ddc8abc",
+   "sha256": "f1daaec18c7830c60883bec27434a9e002f904815b9395f5a0953580cf10be2a",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/requests/.keep",
+   "source_path": "site/factory/dinis-cruz/account-f/requests/.keep",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "changed_in_copy": null
+  },
+  {
+   "path": "site/factory/dinis-cruz/account-f/restart.md",
+   "source_path": "site/factory/dinis-cruz/account-f/restart.md",
+   "source_commit": "96b8166087d95cf40a8e30d95d1d8b4c26bd35e3",
+   "sha256": "767eecd1d854f0a32d16a7947595cdf627b6953032357edc26e7398155249cfd",
+   "changed_in_copy": null
+  }
+ ]
+}

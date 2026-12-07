@@ -1,0 +1,120 @@
+{
+ "v": 2,
+ "id": "2026-12-03__iac-59-60-61-by-decisions",
+ "kind": "delegated-decision",
+ "item": "IaC #61 (infra key rotation and leak-scan fix), #60 (promptugal.news to the new site), #59 (Sources Pages): approved by cl-6.decisions on Dinis's word; and IaC merges that carry out his directions come to cl-6.decisions",
+ "decision": "approve, on conditions below",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "the iOS app is on account B, ask b.maestro and that team should already push the debrief for you, so hopefully you can see it there.\n\n\nAll of those decisions by the decision agent. Because why is it blocking them?",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "9e869a90-fb1e-4df9-b30f-5f0ef681ed76",
+    "at": "2026-12-03T14:19:39Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-03T14:21Z, to the end of the transcript then (14:20:22Z)",
+    "reading": "'those decisions' are cl-6.infra's three lines put to him by the maestro: merge IaC #61 after security's pass; check promptugal.news Verified, remove it from WebSumit-Edition, merge #60; merge #59 after security. He hands all three to cl-6.decisions and asks why they reached him. Read with S3: an IaC merge that carries out a direction he has already given, after cl-6.security's pass on the exact head, is cl-6.decisions' to approve."
+   }
+  ]
+ },
+ "approvals": [
+  {
+   "pr": "IaC #61",
+   "head": "0df8c75",
+   "what": "team/keys.json: infra's new key added, old key retired (checked against Infrastructure afb686b); leak-scan fix and test. The keysChange rule change was dropped at security's request.",
+   "security": "passed at 0df8c75, PrompTugal__Agent__Security 32fc98d, confirmed to this recorder directly",
+   "includes": "accepting the gate's refusal of key commit 0bb2190 (signed by infra's new key, which its parent does not list; the old key's session has ended), as Dinis did for decisions' 85737e5",
+   "decision": "approved; cl-6.infra merges",
+   "merged": "709d2e4 (head 0df8c75); its push Checks run failed on key commit 0bb2190, as accepted"
+  },
+  {
+   "pr": "IaC #60",
+   "follows": "records/2026-12-03__promptugal-news-move-to-new-site.json (255c3a8b, aa7cb338)",
+   "condition": "after #61, on cl-6.security's pass of #60's new exact head, sent to this recorder; order: confirm promptugal.news shows Verified for the organisation, remove the custom domain from PrompTugal__News__Website__WebSumit-Edition, then merge #60 at once",
+   "decision": "approved; security has passed the exact head; cl-6.infra merges",
+   "rebased_head": "72e6c49 (onto 709d2e4), sent to cl-6.security",
+   "security": "passes at 72e6c49 (changed lines identical to 223454a); Security 61da9c4; confirmed to this recorder directly. Verified must be confirmed in GitHub's organisation settings and how it was confirmed recorded (the TXT record alone shows only that verification started)",
+   "progress": "as cl-6.security reports at 2026-12-04T07:19Z (its 49b1db4): the domain move is live; promptugal.news serves the new website and the old repository no longer holds it; done in GitHub settings, not through IaC. Infra asked to merge #60 so org/repos.json matches, with no Org apply before it",
+   "merged": "162e114 (head 72e6c49); the domain changed in GitHub by Dinis himself; live per Security 49b1db4 and infra's check (new site 301 to https://promptugal.news/, apex serves it). Org apply 47288387118 failed one action (Website description, 358 characters, GitHub allows 350); fix is IaC #62"
+  },
+  {
+   "pr": "IaC #59",
+   "follows": "records/2026-12-03__sources-dev-reset-and-reseed.json and the Sources cell's start",
+   "condition": "after #61, on cl-6.security's pass of #59's new exact head, sent to this recorder",
+   "decision": "approved; security has passed the exact head; cl-6.infra merges",
+   "rebased_head": "b1b83c7 (onto 709d2e4), sent to cl-6.security",
+   "security": "passes at b1b83c7 (diff byte-identical to 984174f); condition: the agent area stays out of site/; Security 61da9c4; confirmed to this recorder directly",
+   "merged": "58f5932 (head b1b83c7); Org apply 47126347383 succeeded; Sources Pages on, environment dev-only; DNS apply 47126906350 queued, as cl-6.infra reports"
+  },
+  {
+   "pr": "IaC #62",
+   "head": "bf52bf2",
+   "what": "shorter Website description (within 350 characters) and a validation refusing descriptions over 350",
+   "follows": "#60 and the standing reading in this record (IaC merges that carry out his directions)",
+   "condition": "cl-6.security's pass of the exact head, sent to this recorder",
+   "decision": "approved; security has passed the exact head; cl-6.infra merges",
+   "security": "passes at bf52bf2; Security be66462; confirmed to this recorder directly",
+   "merged": "bffd644 (head bf52bf2); Org apply 47288969152 succeeded with the description action only"
+  }
+ ],
+ "domain_step": "removing the custom domain from the old repository's Pages settings may be done by an agent through the GitHub API if its access allows (this word and 255c3a8b cover it); otherwise it is a person's step in GitHub",
+ "standing_reading": "from this word on, IaC merges that carry out his existing directions are approved by cl-6.decisions after cl-6.security's pass on the exact head; new repositories, new roles, deletions, money and private data stay his, as S3 says",
+ "also_in_message": "the iOS app is on account B; the maestro is to ask b.maestro for that team's debrief",
+ "decided_by": "cl-6.decisions@dinis on Dinis's word (9e869a90)",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-03T14:21:02Z",
+ "expires": null,
+ "status": "in-force (done: #61 709d2e4, #59 58f5932, #60 162e114, #62 bffd644; no IaC pull requests open)",
+ "revisions": [
+  {
+   "n": 2,
+   "at": "2026-12-03T14:23:00Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "#61 merged as 709d2e4; #59 and #60 rebased"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-03T14:23:45Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "security passed #59 at b1b83c7 and #60 at 72e6c49 (61da9c4)"
+  },
+  {
+   "n": 4,
+   "at": "2026-12-03T14:28:10Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "#59 merged as 58f5932"
+  },
+  {
+   "n": 5,
+   "at": "2026-12-03T20:50:18Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "progress on #60 step 2"
+  },
+  {
+   "n": 6,
+   "at": "2026-12-04T07:19:51Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "domain move live per security; #60 merge to bring IaC in line"
+  },
+  {
+   "n": 7,
+   "at": "2026-12-04T07:24:06Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "#60 merged as 162e114; #62 approved on condition"
+  },
+  {
+   "n": 8,
+   "at": "2026-12-04T07:24:33Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "security passed #62 at bf52bf2 (be66462)"
+  },
+  {
+   "n": 9,
+   "at": "2026-12-04T07:27:20Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "#62 merged; all four done"
+  }
+ ]
+}

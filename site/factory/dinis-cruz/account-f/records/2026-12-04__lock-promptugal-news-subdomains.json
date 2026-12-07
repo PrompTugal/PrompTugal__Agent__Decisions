@@ -1,0 +1,62 @@
+{
+ "v": 2,
+ "id": "2026-12-04__lock-promptugal-news-subdomains",
+ "kind": "decision-words",
+ "item": "Lock *.promptugal.news to the PrompTugal organisation so no other repository can claim it",
+ "decision": "yes (direction); IaC verification records approved by cl-6.decisions after security's pass on the exact head",
+ "summary": "GitHub's apex verification of promptugal.news covers only immediate subdomains, so two-level names (fringe.agent., london.live., place.agent., norte.places. ...) are open. An IaC PR that publishes verification TXT records for agent., live., places. and place.agent.promptugal.news carries out his direction; it adds no access and narrows takeover risk. Verifying each in the organisation's Settings, Pages stays his.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yeah, actually, why can't we just add that organization, which I think we already do? Don't we already have a lock on Prompt2Gal News as an organization?\n\n*.promptugal.news \n\nNobody can add this domain in any other repos. I thought we had done the verification of the domain.",
+    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+    "event_uuid": "29ea31af-2404-44db-bfdb-f4b30427b2bd",
+    "at": "2026-12-04T21:39:18Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-04T21:45:54Z",
+    "reading": "he wants every name under promptugal.news locked to the PrompTugal organisation, so no other repository can claim one. 'Prompt2Gal' is speech-to-text for PrompTugal. Verification TXT records for the second-level parents carry this out; S3 and his standing reading 9e869a90 (IaC merges carrying out his directions, after security's pass on the exact head) let cl-6.decisions approve that PR. Not covered: anything beyond those TXT records. The dangling london.live.promptugal.news (security S-2026-12-04-e) is fixed in the same direction, removed or re-claimed as security advises, in the same PR or its own, on security's pass."
+   }
+  ]
+ },
+ "approval": {
+  "what": "an IaC PR adding GitHub Pages verification TXT records for agent., live., places. and place.agent.promptugal.news, and fixing london.live.promptugal.news as security advises",
+  "condition": "cl-6.security passes the exact head and tells cl-6.decisions directly; infra merges only that head",
+  "left_for_dinis": "(1) in the PrompTugal organisation, Settings, Pages, Add a domain for each of agent.promptugal.news, live.promptugal.news, places.promptugal.news and place.agent.promptugal.news, and send cl-6.infra the four TXT name and value pairs GitHub shows (public DNS values, not secrets); (2) once DNS apply has created them, click Verify on each; (3) check the apex promptugal.news still shows Verified",
+  "london_live": "cl-6.infra: the domain is held by its repository (not unclaimed); Pages has never deployed since 2 Dec; cl-6.london asked to push one signed commit so it deploys. No DNS change needed."
+ },
+ "decided_by": "Dinis Cruz (his words); IaC approval by cl-6.decisions under S3 and 9e869a90",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:f662088098fb3f4e",
+ "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+ "at": "2026-12-04T21:45:54Z",
+ "expires": null,
+ "status": "done",
+ "revisions": [
+  {
+   "n": 1,
+   "at": "2026-12-04T21:46:47Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "GitHub shows the TXT values only to an organisation owner, so the PR waits for Dinis's four pairs; london.live is claimed, not dangling"
+  },
+  {
+   "n": 2,
+   "at": "2026-12-05T00:39:36Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "done by Dinis's hand; TXT records checked in public DNS"
+  },
+  {
+   "n": 3,
+   "at": "2026-12-05T00:39:49Z",
+   "by": "cl-6.decisions@dinis",
+   "why": "security's closure f91ec3a"
+  }
+ ],
+ "outcome": {
+  "by": "Dinis, by hand in the organisation's Settings, Pages (no IaC PR needed, nothing approved)",
+  "reported_by": "cl-6.infra, from a screenshot of the Verified domains page shown in its session: promptugal.news, agent., live., places. and place.agent.promptugal.news all Verified",
+  "checked_by_recorder": "at 2026-12-05T00:39:36Z the five _github-pages-challenge-PrompTugal TXT records resolve in public DNS (dns.google); the Verified status itself not seen by the recorder",
+  "keep": "the five TXT records must stay",
+  "london_live": "covered by live.; still awaits its first deploy from cl-6.london",
+  "security": "cl-6.security read the five TXT records at 00:39Z and closed S-2026-12-04-e, record PrompTugal__Agent__Security f91ec3a"
+ }
+}
