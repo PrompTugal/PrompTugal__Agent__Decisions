@@ -358,3 +358,4 @@ One line per signed record: time (UTC), record, item, decision, reviewers. Newes
 - 2026-12-07T01:08:13Z approved IaC #69 rebased head 60a590e under S3 (security f61de0c); held locally. #71 32be17b waits for the renames.
 - 2026-12-07T01:59:50Z recorded Dinis b7dca258 (01:57:20Z) and 876601a2 (01:58:39Z), maestro's session: hourly wake for cl-6.chatgpt (maestro made 4-hourly: to settle), yes to renames, ChatGPT agent in Newsroom, no force push, he refreshes the maestro, asks for the signing check explained.
 - 2026-12-07T02:08:16Z home moved to PrompTugal/PrompTugal__Agent__Decisions: key 92e05d7, seed fe5f05c, snapshot c6c8bcf; the eight held records are in the snapshot.
+- 2026-12-07T02:09:08Z recorded Dinis 09531fdf, 1a62ca19, 09bca440, b1d0d564 (maestro gen 13's session, 02:06 to 02:08Z): renames done, yes to S-2026-12-07-a, yes to the leavers list; #71 32be17b approved under S3.

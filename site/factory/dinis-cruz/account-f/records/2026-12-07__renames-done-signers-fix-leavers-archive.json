@@ -1,0 +1,69 @@
+{
+ "v": 2,
+ "id": "2026-12-07__renames-done-signers-fix-leavers-archive",
+ "kind": "decision-words",
+ "item": "The three legacy homes renamed by his hand; yes to the signers fix S-2026-12-07-a in the maestro home; yes to archiving the leavers list as proposed; decisions moves everything into its new repository",
+ "decision": "renames done (his act); yes to S-2026-12-07-a; yes to the leavers list; the move is done",
+ "summary": "(1) 'ok I just renamed ...PrompTugal__Agent__Maestro and ...PrompTugal__Agent__Licence-to-Operate': with the decisions repository, all three homes now answer to PrompTugal__Agent__<Role> (the maestro's ls-remote at 02:08:13Z). (2) 'yes, apply S-2026-12-07-a': the maestro home's signers gate trusts only its own site/keys/ (commit 390d227 on a maestro branch; security accepted the shape); this is his own yes, on top of my S3 approval. (3) 'yes, archive the leavers list as proposed': the maestro's draft leavers/2026-12-07.json (70 dormant agents and 14 older sessions, 73 proposed for archiving, 11 for their cell lead): one at a time, wakes off and keys retired first, as the maestro proposed; I have not read the list. (4) 'now the decisions ... now has the repo, so they should be able to move everything into it': done by me at 02:07Z, see the key commit 92e05d7, the seed fe5f05c and the snapshot c6c8bcf in this repository. Not covered: archiving anything outside that list, deleting a repository, and any key or connector.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "ok I just renamed https://github.com/PrompTugal/PrompTugal__Agent__Maestro\nand https://github.com/PrompTugal/PrompTugal__Agent__Licence-to-Operate",
+    "session": "https://claude.ai/code/session_016CrbJLBDcRJSva2DWpKKvV",
+    "event_uuid": "09531fdf-3d3a-4c26-9969-1ad6397a089d",
+    "at": "2026-12-07T02:08:11Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T02:09:08Z",
+    "reading": "the decisions home had already resolved under its new name"
+   },
+   {
+    "dinis_words": "yes, apply S-2026-12-07-a\"",
+    "session": "https://claude.ai/code/session_016CrbJLBDcRJSva2DWpKKvV",
+    "event_uuid": "1a62ca19-907e-4d68-83d0-b203f28ea527",
+    "at": "2026-12-07T02:08:27Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T02:09:08Z",
+    "reading": "the stray quote mark is his typing"
+   },
+   {
+    "dinis_words": "yes, archive the leavers list as proposed",
+    "session": "https://claude.ai/code/session_016CrbJLBDcRJSva2DWpKKvV",
+    "event_uuid": "09bca440-105b-4e23-bba7-b5e937c2d14c",
+    "at": "2026-12-07T02:08:38Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T02:09:08Z",
+    "reading": "the list is the maestro's draft"
+   },
+   {
+    "dinis_words": "Okay, now the decisions are all good, right? Because the decisions... now has the repo, so they should be able to move everything into it, correct?",
+    "session": "https://claude.ai/code/session_016CrbJLBDcRJSva2DWpKKvV",
+    "event_uuid": "b1d0d564-9e6c-4f0d-a077-af1fbfb79b45",
+    "at": "2026-12-07T02:06:19Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-07T02:09:08Z",
+    "reading": "a question; answered by the move"
+   }
+  ]
+ },
+ "approved_under_s3": [
+  {
+   "item": "IaC #71, exact head 32be17b: the three renamed homes in IaC (PrompTugal__Agent__Maestro, Decisions, Licence-to-Operate) and the Site__Agent__ allowance leaving the name rule",
+   "security": "passed by cl-6.security with the ordering condition (no IaC merge or apply between the first rename and #71's merge), as infra told me",
+   "conditions": [
+    "infra confirms the three renames resolve (the maestro's check at 02:08:13Z says they do)",
+    "no other IaC merge until #71 is merged, then Org apply must plan no repository creation for these three"
+   ],
+   "merge_by": "cl-6.infra, then it reports the merge commit"
+  }
+ ],
+ "follows": [
+  "records/2026-12-07__chatgpt-wake-renames-newsroom-no-force-push.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-07T02:09:08Z",
+ "expires": null,
+ "status": "in-force"
+}
