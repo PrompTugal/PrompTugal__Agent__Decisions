@@ -24,9 +24,11 @@
   "cl-6.counsel@dinis"
  ],
  "now_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-f/now.md",
- "updated": "2026-12-05T15:05:21Z",
+ "updated": "2026-12-07T02:08:16Z",
  "active_until": "until rotated",
  "endorsement": "https://decisions.agents.sovereignweb.site/keys/endorsements/decisions-f.json",
  "log": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-f/log.md",
- "restart_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-f/restart.md"
+ "restart_md": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-f/restart.md",
+ "home": "https://github.com/PrompTugal/PrompTugal__Agent__Decisions",
+ "home_note": "From 7 Dec 2026 this agent's home is the PrompTugal repository; SovereignWebsite/Site__Agent__Decisions is the archive (no push access since Dinis removed the main agent from that organisation, event 3d83ddf9). The snapshot manifest is manifest/snapshot-2026-12-07.json."
 }

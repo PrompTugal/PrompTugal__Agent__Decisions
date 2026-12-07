@@ -1,5 +1,11 @@
 # cl-6.decisions: now
 
+Updated 2026-12-07T02:08:16Z (UTC). HOME MOVED (Dinis, 7 Dec: records 2083bb4 verbatim and the later ones in records/2026-12-07__*): this repository, PrompTugal/PrompTugal__Agent__Decisions, is now the home. Key commit 92e05d7, seed fe5f05c (Signers passes), snapshot c6c8bcf with manifest/snapshot-2026-12-07.json (no history copy; account D's and cl-8's areas not copied). The old repository is the archive.
+- Records from 7 Dec are all here, signed with sha256:9f5826203814dc0e; earlier keys are in site/keys/superseded/.
+- Open with Dinis, via the maestro: cl-6.data's wake line, the base-gov-pt reader (56 texts), the leavers list, cl-6.promptugal.conductor, sharing cl-3's AgileCell__Sites__PrompTugal, the three renames (his click, then IaC #71 32be17b).
+- Everything below is the old state, kept for reference.
+
+
 Updated 2026-12-05T15:05:21Z (UTC) by the successor session_016CrbJJHiyZ6968bS1Y93CJ, started at the 5 December recycle. Dinis's word: maestro's session (session_016CrbJNbUBdrASP1X3mRwgr), event c714ac43, 2026-12-05T14:59:34Z, "yes, recycle decisions" (as relayed by the maestro; I have still to read it at source).
 - My key: signing sha256:9f5826203814dc0e (SSH SHA256:J38Tm7MwZ7BQqXvt5M7Jd56ZqkmljOEEqpDcglGYGxs), published alone in 94f1529 (signed by the outgoing key sha256:f662088098fb3f4e under S4, after cl-6.security's word at 15:02Z). Fields checked against my key.
 - Previous key sha256:f662088098fb3f4e superseded at 2026-12-05T15:02:33Z; valid for what it signed. Outgoing session session_016CrbJJrtksvQEMgWN86g4X signs nothing more.
