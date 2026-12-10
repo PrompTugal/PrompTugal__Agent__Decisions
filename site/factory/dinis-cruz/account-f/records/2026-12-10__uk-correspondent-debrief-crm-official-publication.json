@@ -1,0 +1,38 @@
+{
+ "v": 2,
+ "id": "2026-12-10__uk-correspondent-debrief-crm-official-publication",
+ "kind": "decision-words",
+ "item": "Dinis's two messages to the maestro on 10 Dec: weekly debrief, UK correspondent, a CRM agent, and a map of becoming an official publication",
+ "decision": "his asks, in force as asks; none is an approval, a grant or a registration, and none starts anything by itself",
+ "summary": "Read at source. (1) a42e30e5: he asks for an admin-page debrief of the last week (a presentation, viewable on the page, downloadable as a PDF, usable as a LinkedIn update), to be sent to the other maestros, who are to keep pinging him until he acknowledges it; he wants the UK correspondent role, which is him, writing interviews and publishing materials (Black Hat interviews), starting with the debrief; he asks the maestro to check the CRM and to create a PrompTugal CRM agent to track activities, outreach, news to follow up and articles; he wants the articles tied to him found and mapped; he wants to be quoted directly on the site as a journalist and as an editor. On the main maestro he says it can use Claude compaction so it has fewer generations. (2) c1313873: he asks the maestro to map what it would take to become an official publication in Portugal and in the UK, the legal requirements, fees and what he must pay, because he wants to do that now; he will ask another agent in the newsroom to write an article on it and to check the map. Limits of the reading: the maestro's relay said 'No recycle while he works here' and quoted 'agents that I'm actively working on'; that quote is not in a42e30e5, so the no-recycle rule and 'gen 14 is cancelled' are the maestro's reading of the compaction line, not his words here. He asked to map the publication route; he did not say register today. The CRM agent is his ask to create; its start prompt still needs security's pass and the usual start rules.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "So can you check the guidance on the other maestros, right? Because I think we're now saying that the main maestro we can use chat the Claude compactation ... can you create a Summit CRM agent here so we start to also track from an activity point of view from the people. A prompt to go CRM ... And I want to start to quote me directly on the website as a journalist, because I want to take that role now and as an editor. (extract; full text in the event)",
+    "session": "https://claude.ai/code/session_016CrbJLBDcRJSva2DWpKKvV",
+    "event_uuid": "a42e30e5-2cc8-40b3-962a-2011f8e58d8b",
+    "at": "2026-12-10T18:19:50Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-10T18:32:03Z",
+    "reading": "'Summit CRM' and 'A prompt to go CRM' are speech-to-text for a PrompTugal CRM agent; 'Claude compactation' is Claude compaction"
+   },
+   {
+    "dinis_words": "I would like you to map what it would take to become an official publication in Portugal, an official publication in the UK, and what's the legal requirements and how everything fares and the fees and what I need to pay, because I want to do that now.",
+    "session": "https://claude.ai/code/session_016CrbJLBDcRJSva2DWpKKvV",
+    "event_uuid": "c1313873-f892-4f46-9e56-a124f61c26e2",
+    "at": "2026-12-10T18:20:31Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-10T18:32:03Z",
+    "reading": "an ask to map the route and costs; registration itself is not asked in this message"
+   }
+  ]
+ },
+ "follows": [],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-10T18:32:03Z",
+ "expires": null,
+ "status": "in force as asks; the maestro and the editor carry them out; the CRM agent start waits for security's pass"
+}
