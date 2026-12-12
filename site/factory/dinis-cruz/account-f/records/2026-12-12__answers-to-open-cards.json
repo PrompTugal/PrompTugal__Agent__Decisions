@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-12__answers-to-open-cards",
+ "kind": "decision-words",
+ "item": "Dinis, 12 Dec 02:48:16Z, in this session: answers to the open cards (voice-typed, some words garbled)",
+ "decision": "his words in force, each read narrowly and with its gate. (1) ENISA: yes, publish its data, because it is a public body and we collect and re-publish rather than answer a query, 'unless there's some crazy legal stuff'; rights decides whether its robots.txt naming Claude agents is such a block, and until rights answers that question the ENISA source stays as rights set it. (2) CISA KEV: I read 'replace the new repo for Sisakev' as yes to the P98 swap (one GET per wake from the cisagov/kev-data copy instead of cisa.gov); this reading is mine and is to be confirmed by one plain question before P98 is applied. (3) Images key commit 0028043: option B, keep it and add a signed follow-up and an exceptions note; no force-push. 'Go to ISC do' is not clear and is not recorded. (4) cl-6.images Artifact question: yes to the publish and the vault read, with 'very little private' because everything is public; one private artifact at most, only if needed, via the P97 draft. (5) The 56 base-gov-pt texts: no agent reads them now; build a parser, save the output in a vault, process it, run twice daily, share with the cell. Sharing means cl-3's cell as I read it, and who reads the texts is no longer open. (6) Vault name promptugal-images-review: yes. (7) IPMA: he says rights is done as long as no charging is shown on those pages; this matches 2026-12-12__ipma-pages-never-charged-events-homepage-contacts. (8) T-0003: yes, run now. (9) Raw data to the public vault: yes while the material is public and its source is credited; this does not lift rights' stops (events-pt Teatro das Figuras, open-meteo-london, social), the deny list in my P85 plan, the no-base-gov-pt-object-text limit, or token custody, which stays his (D1). Nothing here grants a charge, a key, a new host or a spend.",
+ "summary": "His own message in my session (web_claude_ai), answering the numbered list I gave him. I did not put his words into other sessions; the maestro relays them, with this event id. Unclear and left out: 'go to ISC do'. My readings of 'Sisakev' (CISA KEV) and 'share with the cell' (cl-3) are marked as mine. R4: no session starts without his words in the maestro's session; the twice-daily wake and the conductor start still need his words there. Security passes and rights rulings stand for every item.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "1.1, the Inisa data, which has to be available publicly, right? Because Inisa is a public body, is that we're not, in a way, you're not just necessarily Claude bot, right? You are, because you're not serving this as part of a query, right? This is not like you going to a query. We go in there, grab the news, save it in our newsroom, and then providing it, right? So I think we need to do it, right? Unless there's some crazy legal stuff on it, right? But I think on Inisa, absolutely. Yes. Can you replace the new repo for Sisakev? Add a signed follow-up and an exception, right? And then if true, if need, go to ISC do. Yes, correct. Images, publish, vault reads. Again, we should have very little private artifacts, right? Because everything we do is public. I read the 50 base tests. No, we need to create a parser for it, and then we need to save it in a vault, and then we need to process it. And then, run twice daily, and then share with the cell, correct. And the vault name, from Portugal Images Review, correct. And I think we already done the APMA rights, right? Is that we're not doing any charging when we show those pages. Yes, run the T003 now. And push raw data to the public vault. As long as it's public, unless we get it from somewhere else, as long as we credit where it went, where it came from, it's okay to have it there. .",
+    "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+    "event_uuid": "9fbbdd76-3cce-48d5-9108-c74b4de76490",
+    "at": "2026-12-12T02:48:16Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "his message in my own session; read with list_events at 2026-12-12T02:48:42Z",
+    "reading": "nine answers, each bounded by its gate; two readings are mine and one phrase is left out"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-12__ipma-pages-never-charged-events-homepage-contacts.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T02:48:42Z",
+ "expires": null,
+ "status": "in force item by item with the gates stated"
+}
