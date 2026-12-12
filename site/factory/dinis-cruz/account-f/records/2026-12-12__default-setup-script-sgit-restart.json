@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-12__default-setup-script-sgit-restart",
+ "kind": "decision-words",
+ "item": "Dinis, 12 Dec 00:30:15Z: agents can use sgit; he updated the default setup script; if any issue, restart that session",
+ "decision": "his act and words, in force: the default environment setup script now installs openssh-client if ssh-keygen is missing and pip installs sgit-ai; a session with an issue is restarted. They grant no vault, host, key or token",
+ "summary": "Read at source (maestro's session, web_claude_ai). He says 'Designing, they can use sgit' (the first word is probably speech-to-text; the maestro reads 'Regarding', which is plausible but not certain; the agents it is about are not named), then that he has just updated the default setup script, and gives it: \"#!/bin/bash\\n# ssh-keygen for signed commits (agents sign with their own session key)\\ncommand -v ssh-keygen >/dev/null || (apt-get update -q && apt-get install -y -q openssh-client) || true\\npip install sgit-ai\" Then: 'If any issue, you just restart that session.' Limits of the reading: the setup script runs only when a fresh container is built, so existing sessions do not have the tools until restarted. 'They can use sgit' says the tool may be used; it does not grant any vault, host, key, token or custody, which stay with cl-6.abp, security and his own words (D1). 'Restart that session' is about a session with an issue; it does not name archive and unarchive, which is the maestro's proposal, and the archive tool is meant for a session a person is done with. Restarting loses what is not pushed.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Designing, they can use sgit. I also just updated the default setup script to be [script as above] If any issue, you just restart that session.",
+    "session": "https://claude.ai/code/session_016CrbJLBDcRJSva2DWpKKvV",
+    "event_uuid": "d2bae5a5-8d36-4165-8ec3-495c8ab5d06f",
+    "at": "2026-12-12T00:30:15Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-12T00:31:36Z",
+    "reading": "the tool may be used; the setup script is his act; restart a session with an issue; no access is granted"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-12__editor-workflow-official-sources-portugal-incidents.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T00:31:36Z",
+ "expires": null,
+ "status": "in force as stated; how a restart is done is for the maestro and security to settle"
+}
