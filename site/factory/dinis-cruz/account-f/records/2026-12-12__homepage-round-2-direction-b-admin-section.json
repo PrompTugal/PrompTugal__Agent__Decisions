@@ -1,0 +1,32 @@
+{
+ "v": 2,
+ "id": "2026-12-12__homepage-round-2-direction-b-admin-section",
+ "kind": "decision-words",
+ "item": "Dinis, 12 Dec 13:21:06Z, in cl-6.homepage's session: go with direction B, town by town, for design round 2; the admin section is also needed",
+ "decision": "his words in force: design round 2 for the home page refines direction B, 'Town by town' (Newsroom 4d1e5b5 as cl-6.homepage names it; not read by me); an admin section is needed. How the admin section is switched on and whether it is linked from public pages is not stated by him and stays open. cl-6.homepage reads it as /admin/ on as an unlisted index; that is its reading. It grants no charge, source, host, key or session start, and no per-reader data on the admin pages beyond what security and rights allow (aggregates of 5 or more, city and country only)",
+ "summary": "Read at source with get_event (cl-6.homepage session, web_claude_ai). Text matches the relay: 'go with B, town by town, for round 2 / that looks much better / we also need the admin section'. I record B as the design direction only. This follows his 02:50:09Z words (home page link to weather, admin page with a ChatGPT prompt). The earlier open questions on the old observability files and the old counter are not answered by this message.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "go with B, town by town, for round 2 \n\nthat looks much better\n\nwe also need the admin section",
+    "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+    "event_uuid": "ded4d4d6-3012-442c-8b8b-d566c3b30213",
+    "at": "2026-12-12T13:21:06Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-12T13:21:56Z; matches the relay",
+    "reading": "design direction B for round 2; admin section needed; its exposure left open"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-12__home-no-weather-designer-rounds-chatgpt-prompt-page.json",
+  "records/2026-12-12__views-beacons-collection-admin-pages.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T13:21:56Z",
+ "expires": null,
+ "status": "in force for direction B and the need for an admin section; exposure open"
+}
