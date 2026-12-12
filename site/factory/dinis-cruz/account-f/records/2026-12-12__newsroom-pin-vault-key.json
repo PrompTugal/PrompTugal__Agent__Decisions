@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-12__newsroom-pin-vault-key",
+ "kind": "decision-words",
+ "item": "Dinis, 12 Dec 00:40:38Z, in cl-6.newsroom's session: push 8a90768 with cl-6.vault's key in the pin",
+ "decision": "his words, in force and acted on: commit 8a90768 is pushed to PrompTugal__News__Newsroom with cl-6.vault's key in the signers pin",
+ "summary": "Read at source (list_events, cl-6.newsroom's session, web_claude_ai). The maestro relayed it and said it is done as PrompTugal__News__Newsroom dev bad5a9d under abp P78, with security's post-check asked. The newsroom session's own push output (at 00:40:48Z) shows 33ee2ac..bad5a9d to dev, signers-exit=0, gate pass over 55 files, and the key file site/keys/cl-6.vault.json. Limits: I have read the push output, not the commit, and I have not checked what 8a90768 contains beyond that. The words name one commit and one key in the pin; they are not a general grant for cl-6.vault to push elsewhere. Adding a key to a pin lets that agent push to the repository: security's post-check is still open and I do not replace it.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "push 8a90768 with cl-6.vault's key in the pin",
+    "session": "https://claude.ai/code/session_016CrbJKMsYVwcwdnRBvYFU2",
+    "event_uuid": "db023efa-b757-4d6b-80d8-d296f2fca109",
+    "at": "2026-12-12T00:40:38Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-12T00:41:51Z; the maestro gave no event id, I found it",
+    "reading": "one named commit, one named key in the pin of that repository"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-12__default-setup-script-sgit-restart.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T00:41:51Z",
+ "expires": null,
+ "status": "in force and done; security's post-check open"
+}
