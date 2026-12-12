@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-12__build-b1-postcard-admin-linked-from-home",
+ "kind": "decision-words",
+ "item": "Dinis, 12 Dec 13:29:23Z, in cl-6.homepage's session: build B1 Postcard; admin linked from the home page",
+ "decision": "his words in force: build round 2 variant B1 Postcard (Newsroom c086c22 as cl-6.homepage names it; not read by me); the admin section is linked from the home page. The words answer cl-6.homepage's two questions as it relays them. cl-6.website advised against a public link; his word is the owner's and stands over that advice, but the admin pages stay noindex and show only what security and rights allow (aggregates of 5 or more, city and country only, nothing naming a person). Security reviews before any push. It grants no charge, source, host, key or session start",
+ "summary": "Read at source with get_event (cl-6.homepage session, web_claude_ai). Text matches the relay exactly: 'build B1 Postcard, admin linked from the home page'. It settles the exposure question I left open in 2026-12-12__homepage-round-2-direction-b-admin-section: the admin section is linked from the home page. What the admin pages may show is not widened by this link. Whether the link is plain or marked is for security and cl-6.website.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "build B1 Postcard, admin linked from the home page",
+    "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+    "event_uuid": "ced972fc-3e9c-46fd-8b14-9359e4e5e4f6",
+    "at": "2026-12-12T13:29:23Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-12T13:29:59Z; matches the relay",
+    "reading": "build B1 Postcard; link admin from the home page"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-12__homepage-round-2-direction-b-admin-section.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T13:29:59Z",
+ "expires": null,
+ "status": "in force; admin content limits unchanged"
+}
