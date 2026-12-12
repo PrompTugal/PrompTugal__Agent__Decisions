@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "id": "2026-12-12__s37-contact-controller-start-articles",
+ "kind": "decision-words",
+ "item": "Dinis, 12 Dec 02:05:21Z, in cl-6.editor's session: signs off s37 as shown; he and one agent read agent@riskmandate.ai; he is the data controller (with The Cyber Boardroom Ltd, UK company); four where-to-start articles to show",
+ "decision": "his words in force for four things only: (1) s37 is signed off as it was shown to him (I have not read s37); (2) the contact address agent@riskmandate.ai is read by him and one agent; (3) he states he is the data controller, together with The Cyber Boardroom Ltd, a UK company; (4) four articles on newsroom.sgit.ai/articles/ are to be shown as where to start. It grants no source, host, key, charge or publication of anything else",
+ "summary": "Read at source with get_event (cl-6.editor session, web_claude_ai). The message also carries a long block that reads as pasted from account A's desk (T-0003: publish the 11 English Predictions 2027 entries by 08:00 UTC, hold the two European Portuguese drafts, cell publish commit e44486f). I record that block as material he pasted, not as his own instruction: the words 'tell it to pick up T-0003 now' are addressed to him by the desk. Whether he wants T-0003 run is not stated in his own words; the maestro relays it as his decision, so the maestro or editor should ask him plainly if the editor needs it. Editorial review and security gates stand. The four article links are the ones in his message; I did not open them.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "I sign off s37 as shown | I and one of our agents reads agent@riskmandate.ai | I'm the data controller (and The Cyber Boardroom Ltd, UK company) | here are articles to show on where to start (where-journalists-start, a-call-for-help, where-are-the-gen-zx-journalists, promptugal-strategy, all on newsroom.sgit.ai/articles/)",
+    "session": "https://claude.ai/code/session_016CrbJNbuUZZbhasEjY94H6",
+    "event_uuid": "30655134-ae55-4574-9fb6-31fc390f1ef4",
+    "at": "2026-12-12T02:05:21Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-12T02:06:28Z; the maestro's relay (02:07Z) matches the first four items",
+    "reading": "four narrow items; the T-0003 block is pasted desk text, not recorded as his instruction"
+   }
+  ]
+ },
+ "follows": [],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T02:06:28Z",
+ "expires": null,
+ "status": "in force for the four items; T-0003 not recorded as his word"
+}
