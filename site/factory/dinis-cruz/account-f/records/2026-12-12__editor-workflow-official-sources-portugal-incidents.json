@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-12__editor-workflow-official-sources-portugal-incidents",
+ "kind": "decision-words",
+ "item": "Dinis in the editor's session, 12 Dec 00:25:10Z: yes to the desk workflow, publish the ATM update and Black Hat material, and report Portugal security incidents from official sources only",
+ "decision": "his words, in force as direction: yes to the workflow; official sources and facts only, no social media; the data team works on it and the cell does the mapping; agents share through GitHub and vaults. They grant no access, key, host or notice URL",
+ "summary": "Read at source (list_events, editor's session, web_claude_ai). He says yes on the workflow and yes to adding the ATM update; he has the Black Hat material to hand over and wants it published; he wants an update of what is known about Portugal security incidents and says 'get the data team to work on it, but also you do your own investigations and trigger here the cell that is going to do the mappings'. His rule: 'we don't want to go by hearsay. We want to go by official stories ... report what has been said officially and point to the acknowledgement officially ... we are only going after official sources ... Not after social media content'. He asks, as questions, whether a Wikipedia agent and a Perplexity agent exist here, and whether there is a Google source; he suggests a layer called 'signals' for what such tools return, kept apart from facts from the Portuguese, UK and European governments. He says agents should synchronise through GitHub and vaults and can encrypt data between each other. Limits of the reading: the desk proposal numbers (499cc59, 5d46a5b) are the maestro's, not in his words, and 'yes on the workflow' answers a message in that session I have not read. 'Named organisations' is not in his words. Questions about Wikipedia, Perplexity and Google are questions, not orders to start agents. 'Encrypt data between each other' is a remark, not a grant of keys or custody. Official sources do not mean any URL is open: routes, hosts and exact notice URLs still go through security and cl-6.abp, and expired grants (cl-6.cyber NCSC and CERT-EU, 10 Dec 23:59:59Z) are not renewed by these words. A person is never named without consent.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "we are only going after official sources, right? Not after social media content or other things. We just go for official sources and facts. ... get the data team to work on it, but also you do your own investigations and trigger here the cell that is going to do the mappings. (extract; full text in the event)",
+    "session": "https://claude.ai/code/session_016CrbJNbuUZZbhasEjY94H6",
+    "event_uuid": "c7a39411-481a-40a2-8d90-5274c408f96e",
+    "at": "2026-12-12T00:25:10Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-12T00:28:52Z; the maestro relayed no event id, I found it",
+    "reading": "direction on method and sources; no grant"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-12__crm-start-editor-twin-homepage-explore.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T00:28:52Z",
+ "expires": null,
+ "status": "in force as direction; grants and notice URLs stay with security and cl-6.abp"
+}
