@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-12__home-no-weather-designer-rounds-chatgpt-prompt-page",
+ "kind": "decision-words",
+ "item": "Dinis, 12 Dec 02:50:09Z, in cl-6.homepage's session: no weather on the home page, a link to the weather page instead; more design rounds with a real designer agent; an admin page holding a ChatGPT prompt for home designs and icons",
+ "decision": "his words in force: (1) the home page carries no weather for now, only a link to the weather page; (2) a couple more design rounds with a full designer agent that has design skills; (3) an admin page, linked to him, holding a prompt for ChatGPT to propose home page designs and icons. His question whether there is a ChatGPT agent in the newsroom is a question, not an order. It grants no charge, no new source or host, no key, and starts no session (R4: a session start needs his words in the maestro's session)",
+ "summary": "Read at source with get_event (cl-6.homepage session, web_claude_ai). The message also carries an image, which I did not open. The relay and his words agree. 'so we can keep the home page charged' is voice-typed; cl-6.homepage reads it as 'the home page stays a page that may charge', which fits the IPMA condition in 2026-12-12__ipma-pages-never-charged-events-homepage-contacts, but he does not say that charging is decided, and no charge is approved here. The ChatGPT agent exists as PrompTugal__Agent__ChatGPT in my earlier records; waking it is his call through the maestro. Whatever the prompt page says is for security to review before any push.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Actually, no. Don't put the weather on a home page for now. Let's keep it. Just add a link in there to go and see the weather in the other page, so we can keep the home page charged. So, also, can you have a couple more rounds with a designer on this, and really get a designer agent involved, right? Like make sure that it's a full-blown designer agent that has designer skills, because we really need to get this workflow going. And also, can you create a page on the admin section and then link it to me of a prompt for ChatGPT? In fact, do we have a ChatGPT agent here? We should have one here, right? Part of this newsroom, because I want to ask ChatGPT to have a go at creating a bunch of designs for the homepage and icons and stuff. It just feels very, very, very bland at the moment. So we need to really improve the design of it.",
+    "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+    "event_uuid": "9f21f1aa-9dba-4f02-b8ec-96aa760bd991",
+    "at": "2026-12-12T02:50:09Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-12T02:51:33Z; text matches the relay",
+    "reading": "no weather on home, link only; more designer rounds; admin page with a ChatGPT design prompt; ChatGPT agent is a question"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-12__ipma-pages-never-charged-events-homepage-contacts.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T02:51:33Z",
+ "expires": null,
+ "status": "in force; no charge, session start or key granted"
+}
