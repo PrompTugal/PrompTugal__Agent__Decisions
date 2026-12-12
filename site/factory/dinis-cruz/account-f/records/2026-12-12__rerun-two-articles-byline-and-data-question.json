@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-12__rerun-two-articles-byline-and-data-question",
+ "kind": "decision-words",
+ "item": "Dinis, 12 Dec 00:43:23Z, in the homepage session: yes, re-run the other two articles under his byline; and a question about why there is no data",
+ "decision": "his word in force: yes to re-running two articles under his byline, as the homepage agent proposed. The data remark is a question to the team, not an order",
+ "summary": "Read at source (get_event, homepage session, web_claude_ai, one message). He says 'yes, re-run the other two articles under my byline', and asks, as a question, how there can be no data when lots is being collected from many sources, whether there are surely stories there, and whether materials are being collected. Limits: 'the other two articles' answers a question I have not read; the homepage agent names them as 'The payment desk that could not take payment' and 'Who wrote this, who checked it, who signs it', and I take that as its reading, which fits his earlier approval of the ATM piece to the editor (c7a39411, 'yes, we need to add the update'). It covers a re-run under his byline of those two and no other piece. Each piece still goes through the correspondent desk, and under the strategy nothing of his goes live until he has read that exact version and signed it; this yes does not replace that sign-off. The question about data is not an order to publish anything, to start any collection or to open any source; what is collected and what may be shown stays under rights, abp and security.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "yes, re-run the other two articles under my byline. So I don't understand how we have no data. We're supposed to be collecting lots of data from a lot of sources. Surely there's stories there, right? And there's materials that are being collected. No?",
+    "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+    "event_uuid": "74da095c-57d6-4da4-9245-0c2b76fd3d96",
+    "at": "2026-12-12T00:43:23Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-12T00:44:38Z",
+    "reading": "yes to a re-run of two named articles under his byline, subject to desk and his sign-off; the rest is a question"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-12__crm-start-editor-twin-homepage-explore.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T00:44:38Z",
+ "expires": null,
+ "status": "in force for the two named articles; each needs his sign-off on the exact version"
+}
