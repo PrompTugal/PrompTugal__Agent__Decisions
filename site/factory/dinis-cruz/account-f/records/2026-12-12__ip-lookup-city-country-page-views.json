@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "id": "2026-12-12__ip-lookup-city-country-page-views",
+ "kind": "decision-words",
+ "item": "Dinis, 12 Dec 02:40:23Z, in cl-6.security's session: an IP lookup for city and country is allowed for page-view counting; the earlier removal was a mistake",
+ "decision": "his word in force: security may amend its policy to allow an IP lookup that keeps only the city and the country of a reader, for now, 'and then we'll see if we do anything else later'. It grants nothing beyond city and country; security's own limits stand (in-memory local lookup, IP dropped, no third-party API, threshold 5, reader notice, VIEWS off until schema v2 and byte reviews, per Security 977bf33 as the maestro relays it, which I have not read)",
+ "summary": "Read at source (list_events, cl-6.security session, web_claude_ai, event 96068839-08b8-41ba-8ddf-9d78041545bb). The maestro relayed it with no event id. His next message in that session (453ac1c3-5082-4b5b-8e0b-cd4da6bc7d71, 02:41:37Z) is a belief about two vaults, one public with its public key on the website and one internal; it is not a decision and I do not record it as one. No cookie, tracking identifier or stored IP is granted.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "So just to add to here that it's going to be okay to do the IP lookup, and all we're grabbing is the public, is the city and the country where they come from, and then we'll see if we do anything else later. But for now and that, we just need to adjust our security policy for that, and basically what we were doing before. I think we removed it by mistake.",
+    "session": "https://claude.ai/code/session_016CrbJNg1XgTNMAitqrwF7p",
+    "event_uuid": "96068839-08b8-41ba-8ddf-9d78041545bb",
+    "at": "2026-12-12T02:40:23Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-12T02:42:02Z",
+    "reading": "city and country only, for page-view counting; security adjusts its policy"
+   }
+  ]
+ },
+ "follows": [],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T02:42:02Z",
+ "expires": null,
+ "status": "in force for city and country only; security's gates stand"
+}
