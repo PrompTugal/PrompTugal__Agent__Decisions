@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-12__cyber-section-of-the-site",
+ "kind": "decision-words",
+ "item": "Dinis, 12 Dec 14:51:38Z, in cl-6.maestro's session: first materials from the ChatGPT Cyber session; make the editor, website and homepage agents aware, since the site should have a complete section for this cyber content",
+ "decision": "his words in force as direction: the editor, website and homepage agents are made aware of the Cyber Correspondent materials, and the site should have a complete section for them. It is a direction to plan, not a publication: the maestro asked for a plan only, and publishing any draft waits on editor review, security and rights, as the maestro states. It grants no new source or host, no charge, no key, and does not start the Cyber session",
+ "summary": "Read at source (list_events, cl-6.maestro session, web_claude_ai, event 3406ef53-ce28-47c9-9add-ad4240ee0a6f). The maestro relayed it as about 14:55Z; the event time is 14:51:38Z. The message carried an uploaded zip (PrompTugal-Cyber-Reporter.zip), filed by the maestro unchanged at Maestro dev 9d88e79 as it reports; I have not opened the zip and record nothing about its content. It follows his 14:50:28Z words (twin watch, PrompTugal__Agent__ChatGPT__Cyber).",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "here is the first materials created by that session\n\nplease also make the editor, website and homepage agents aware of this, since we should have complete section of the site just for this cyber section",
+    "session": "https://claude.ai/code/session_016CrbJLBDcRJSva2DWpKKvV",
+    "event_uuid": "3406ef53-ce28-47c9-9add-ad4240ee0a6f",
+    "at": "2026-12-12T14:51:38Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-12T14:53:31Z; the maestro relay matches but gave the time as about 14:55Z",
+    "reading": "make the three agents aware; the site should have a complete Cyber section; plan, not publish"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-12__chatgpt-watch-and-chatgpt-cyber-repo.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T14:53:31Z",
+ "expires": null,
+ "status": "in force as direction to plan; publication gates stand"
+}
