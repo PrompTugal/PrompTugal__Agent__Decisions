@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "id": "2026-12-12__ipma-pages-never-charged-events-homepage-contacts",
+ "kind": "decision-words",
+ "item": "Dinis, 12 Dec 01:52:05Z, in cl-6.homepage's session: pages built on IPMA data declared never charged and allowed on the website; Tavira and Teatro das Figuras listings published if their terms allow; build the new homepage; journalists get in touch; every email contact is agent@riskmandate.ai",
+ "decision": "his words in force, read narrowly: (1) pages built on IPMA data may go on the website only if declared never charged and the page they sit in charges nothing; (2) the two events listings may be published only if their terms allow, and rights decides that; (3) a new homepage (Home v3 mock) may be built; (4) journalists join by getting in touch for now; (5) every email contact on the pages is agent@riskmandate.ai. It grants no charge, no new source or host, no key, and does not lift rights' 01:47Z pause of the two events sources",
+ "summary": "Read at source with get_event (cl-6.homepage session, web_claude_ai). His words say 'IPA My Data' and 'Tevido and Teatro de Figuras'; the homepage session reads these as IPMA and Tavira / Teatro das Figuras, and I keep that as their reading, not his exact naming. 'If they allow us' puts the publishing condition with rights, who ruled at 01:47Z that the two sources are not read; that ruling stands until rights rules again. IPMA rights ruling R1 and any charging decision stay his and rights'. Security reviews any push.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yes, the pages built on IPA My Data can be declared, never charged, and they can go on a website. Just make sure that the page that they go into doesn't charge anything. And yeah, and the Tevido and Teatro de Figuras, if they allow us to do it, yeah, publish them. Yes, build a new homepage. And the journalists should get in touch. Ask them for now. Every page here, every email contact should be agent@riskmandate.ai because that's the one that we have agent currently wired up.",
+    "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+    "event_uuid": "9ac9e44d-fa64-4b0c-9a9c-ac2ee53307dc",
+    "at": "2026-12-12T01:52:05Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event at 2026-12-12T01:53:04Z; the relayed text matches word for word",
+    "reading": "IPMA pages allowed if never charged; events listings if rights allows; new homepage yes; journalists get in touch; one contact address"
+   }
+  ]
+ },
+ "follows": [],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T01:53:04Z",
+ "expires": null,
+ "status": "in force as narrowly read; rights and security gates stand"
+}
