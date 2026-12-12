@@ -1,0 +1,40 @@
+{
+ "v": 2,
+ "id": "2026-12-12__crm-start-editor-twin-homepage-explore",
+ "kind": "decision-words",
+ "item": "Dinis, 12 Dec 00:18 to 00:20Z: start the CRM, start the twin editor, the correspondent desk, the GovPT reader, Fringe next year, Explore live and a homepage that reflects the data",
+ "decision": "his words, in force: start the CRM; start the editor here as the twin of the other side's editor; put Explore live; the homepage must reflect the data; Fringe is for next year. The GovPT reader is wanted, but who reads the 56 base-gov-pt texts is NOT answered by these words",
+ "summary": "Read at source. (1) a840a676, maestro's session, 00:18:51Z: he asks the maestro to start the editor here as the twin of the editor on the other side, because he wants to work as an editor on CL1 and have the agents here pick tasks and execute, communicating with him through that editor; 'Yes, start the CRM.'; the correspondent desk is him in the UK and others, and Portugal, so he edits both; 'we need that GovPT reader. That's a very powerful capability. We need that tool'; 'drop everything related to Fringe ... We're not doing anything related to Fringe for now ... next year.' (2) c59766aa, homepage session, 00:20:20Z, with an image attached that I did not view: 'yes, put Explore live'; the homepage 'looks like this at the moment. We can never allow this to happen'; he wants the homepage to reflect the data, asks whether synthetic readers now run on a schedule so the content is alive, says his own articles were lost, and says he will push a strategy document through the maestro that everybody should read. Limits of the reading: 'the GovPT reader' is a tool he wants; the maestro's reading that it flags private names with a person confirming is the maestro's, not his words, and it does not name who reads the 56 base-gov-pt texts of S-2026-12-05-a. 'Put Explore live' answers a proposal in that session that I have not read. The homepage agent's 'never show an empty week' is its reading of the screenshot; his words are that this must never happen. 'Whether synthetic readers run on a schedule' is a question, not an order. None of this is an approval of a grant, a repository, a key or a spend.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "You need to start the editor here. That mirrors, basically, is the twin of the editor from the other side. ... Yes, start the CRM. ... we need that GovPT reader. That's a very powerful capability. We need that tool, and drop everything related to Fringe ... In fact, next year. (extract; full text in the event)",
+    "session": "https://claude.ai/code/session_016CrbJLBDcRJSva2DWpKKvV",
+    "event_uuid": "a840a676-0aa0-4b09-8a3d-fd81e11c7771",
+    "at": "2026-12-12T00:18:51Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event / list_events at 2026-12-12T00:22:55Z",
+    "reading": "'CL1' and 'Summit/GovPT' spellings are speech-to-text; 'start the CRM' is the PrompTugal CRM agent he asked for in a42e30e5"
+   },
+   {
+    "dinis_words": "yes, put Explore live / also Homepage looks like this at the moment. We can never allow this to happen. ... We need a situation where the homepage reflects the data that we have ... because we really need to make sure that this content is alive. And also we kind of lost those articles like that I wrote. ... let me actually go to the Maestro and push a strategy document that everybody should be reading. (extract; full text in the event)",
+    "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+    "event_uuid": "c59766aa-ccb0-4027-b64e-43b58df28bc2",
+    "at": "2026-12-12T00:20:20Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with get_event / list_events at 2026-12-12T00:22:55Z",
+    "reading": "an image was attached and not viewed by the recorder"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-10__uk-correspondent-debrief-crm-official-publication.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T00:22:55Z",
+ "expires": null,
+ "status": "in force; the start of the CRM is covered by his words; the editor start waits for security's pass; the reader of the 56 texts is still open"
+}
