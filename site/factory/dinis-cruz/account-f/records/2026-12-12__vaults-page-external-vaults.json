@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-12__vaults-page-external-vaults",
+ "kind": "decision-words",
+ "item": "Dinis, 12 Dec 01:24:36Z, in cl-6.newsroom's session: yes, the strategy's three vaults show on the back office's Vaults page",
+ "decision": "his word in force: list the three vaults the strategy names (Predictions 2027, Mill Street Bridge, journalism-as-intelligence) on the Vaults page as external vaults. It grants no read key and settles no content check",
+ "summary": "Read at source (list_events, cl-6.newsroom's session, web_claude_ai). He says 'Yes, they should show on the Vaults page because there's nothing confidential in there, right?.' It answers a question I have not read, which the newsroom session relays as: should the strategy's three vaults appear on the back office's Vaults page as external vaults. Limits: 'nothing confidential in there, right?' is his belief put as a question; it is not a clearance of what the vaults hold. cl-6.vault says it has not seen them and cannot confirm that nothing in them is non-public, so the listing is names, holder, one-line purpose and link only. No read key is shown until read_only, redistributable and read_only_confirmed all hold, as the vault stated its own rule. Security reviews before any push. The holder of each vault is still to be named (the maestro is asking cl-1.maestro).",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Yes, they should show on the Vaults page because there's nothing confidential in there, right?.",
+    "session": "https://claude.ai/code/session_016CrbJKMsYVwcwdnRBvYFU2",
+    "event_uuid": "414b34d1-bb66-4db5-b878-c47f063cf575",
+    "at": "2026-12-12T01:24:36Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-12T01:25:42Z; the newsroom session relayed it as about 01:24Z, with no event id",
+    "reading": "yes to listing the three vaults as external; the confidentiality remark is a question, not a clearance"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-12__newsroom-pin-vault-key.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-12T01:25:42Z",
+ "expires": null,
+ "status": "in force for the listing; keys and content stay with the holders, security and rights"
+}
