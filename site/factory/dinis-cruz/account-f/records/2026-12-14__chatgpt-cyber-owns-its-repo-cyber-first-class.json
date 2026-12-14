@@ -1,0 +1,32 @@
+{
+ "v": 2,
+ "id": "2026-12-14__chatgpt-cyber-owns-its-repo-cyber-first-class",
+ "kind": "decision-words",
+ "item": "Dinis, 14 Dec 15:34:04Z, in cl-6.maestro's session: a message to the maestro (pasted, first person) authorising the ChatGPT Cyber Correspondent to own and write directly to PrompTugal__Agent__ChatGPT__Cyber, and setting out the coordination and the priority",
+ "decision": "his words in force, each read narrowly. (1) The ChatGPT Cyber Correspondent agent is authorised to own and write directly to PrompTugal/PrompTugal__Agent__ChatGPT__Cyber; it does not need to work via a fork. This relation is recorded: the repository stays inside the PrompTugal organisation (his standing rule), the agent works in it as its own home, and 'own' is operational, not a transfer outside PrompTugal. It supersedes the fork-only wording of IaC #75's entry (description: 'ChatGPT works in a fork and gets no write access here') as his word; the entry itself is changed only by an IaC PR through infra, security's pass and my approval by exact head. How the agent is given write access (a collaborator, a team, a key) is not stated and is not granted here; no key, token or credential is granted. (2) Coordination for existing sessions, which this message directs and which needs no session start: cl-6.chatgpt keeps a two-way channel with the agent through that repository, includes it in its wakes, and agrees a handover and acknowledgement protocol; cl-6.editor reviews the four bilingual submissions and feeds back; cl-6.website and cl-6.homepage review board/for-review/, build the preview locally and compare it with their Cyber plans; security and rights review submissions, sources, code and workflow and establish how ChatGPT contributions can be accepted given that its current GitHub commits are unsigned. (3) Priority: Cyber as a first-class section of PrompTugal.news, with dedicated pages and the latest analysis and data on the home page. (4) 'Keep existing publication holds in place until resolved.'",
+ "summary": "Read at source (list_events, cl-6.maestro session, web_claude_ai, event 799dc3a3-14bc-4cde-a55d-f75bd0022cc0, 15:34:04Z). The message is a block he pasted into his message ('in case I have not given you this'), written in his first person to the maestro; I take it as his own brief to the maestro. WHAT IT DOES NOT GRANT: it does not waive the signed-commit gate (he asks security and rights to establish how unsigned ChatGPT commits can be accepted; until they do, the gate stands and the unsigned commits are not accepted into anything published); it does not lift any publication hold; it grants no key, token, spend, charge, new host or new source; it starts no session (R4: a new session start still needs his words in the maestro's session; it directs sessions that already exist, cl-6.chatgpt and the others); and it is not by itself the abp one-off grant or security's review for the Cyber cell's seed (signers-pin.json with its own key), which stay as the IaC and cell-setup notes say. It follows 2026-12-12__chatgpt-watch-and-chatgpt-cyber-repo and 2026-12-12__cyber-section-of-the-site. The commit b14ff9a and the board/for-review/ patch are as he and the maestro name them; I have not read them.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "The ChatGPT Cyber Correspondent has now started working and has delivered its first substantial contribution. ... I have explicitly authorised this ChatGPT agent to own and write directly to this repository. Update your records accordingly. It does not need to work via a fork. ... cl-6.decisions - Record the repository ownership and agent relationship. ... My priority is to make Cyber a first-class section of PrompTugal.news, with dedicated pages and the latest analysis and data visible on the homepage. ... Keep existing publication holds in place until resolved.",
+    "session": "https://claude.ai/code/session_016CrbJLBDcRJSva2DWpKKvV",
+    "event_uuid": "799dc3a3-14bc-4cde-a55d-f75bd0022cc0",
+    "at": "2026-12-14T15:34:04Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-14T15:35:25Z; the maestro's relay matches the key lines",
+    "reading": "agent owns and writes directly in its repo inside PrompTugal; coordination of existing sessions; Cyber first-class; holds stay; signed-commit gate not waived"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-12__chatgpt-watch-and-chatgpt-cyber-repo.json",
+  "records/2026-12-12__cyber-section-of-the-site.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-14T15:35:25Z",
+ "expires": null,
+ "status": "in force as narrowly read; signed-commit gate, holds, R4 and IaC process stand"
+}
