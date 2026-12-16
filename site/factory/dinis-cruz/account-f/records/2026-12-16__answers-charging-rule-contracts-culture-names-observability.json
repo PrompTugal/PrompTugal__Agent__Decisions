@@ -1,0 +1,31 @@
+{
+ "v": 2,
+ "id": "2026-12-16__answers-charging-rule-contracts-culture-names-observability",
+ "kind": "decision-words",
+ "item": "Dinis, 16 Dec 02:40:52Z, in cl-6.maestro's session (voice transcript answering the maestro's 00:36Z list): names-allow push, the charging rule, the contracts figure, culture mapping, the health-site visitor id, the observability drain, the home page",
+ "decision": "his words in force, each read narrowly. (1) Newsroom names-allow push: yes, as long as it is public data; the maestro's list wording is not read by me, and the push still needs security's pass of the exact head and the newsroom session's own rule. (2) CHARGING RULE: 'We only charge for our content, not the content that is generated from the other data.' So pages built from other data (such as IPMA, contracts, events) are not charged; whether and what the pages of our own content charge is NOT decided here: no price, meter, account or paywall is approved. (3) 'Free for good' (commit 0edd8b1 wording 'free and always will be'): he did not recognise the phrase and said 'No, we charge'; so that wording is NOT approved word for word, and 'never charged' is not his word for our own content. (4) Contracts figure: 'that's fine': keep the 6 Dec figures as they are (option A: kept with their 'Data as of 6 Dec' label), public data, 'as long as nobody asks us to do it' read as: take it down if a person or the publisher asks. (5) Culture mapping: his go-ahead stands, 'only use data that already exists' (no new source or host). (6) Health-site visitor id: 'we're not doing anything with health now here... not to do with this account'; no action on this account, and it is not consent to any visitor identifier. (7) Asks: make sure the observability drain still works and captures visits to the website; why has the home page not been updated, is design stuck. It grants no new source, host, key, price or spend, and starts no session",
+ "summary": "Read at source (list_events, cl-6.maestro session, web_claude_ai, event 335a3fd2-1ce0-4f7b-b51f-69ddaf118777, 02:40:52Z); the maestro's relay (02:41:58Z) matches the text. It answers my 15 Dec questions: contracts figures A (kept, labelled) and 'free and always will be' (not his wording). The maestro's now.md says Editor 6e73609 marks 32 live stories 'never charged' (passed 1f4aae8); that marker rests on a record I could not verify (decisions/2026-12-12__charge-only-our-own-content.json) and 'never charged' is not what he said about our own content; the Editor, website and security should reconsider it against his words. The 'charge-only-our-own-content' quote the Editor cited ('only the pages of content that we've created should contain charge') fits his words here, but I still hold no event id for it. The wording of any public line stays his.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "audiences. Um, Newsroom names allow push. Yes, that sounds about right. As long as it's public data, it's okay, right? It's not a problem. Free for good. I don't understand what you mean by that. No, we charge. Yeah, I think that's a good idea, actually. We only charge for our content, not the content that is generated from the other data. Yeah, put that there. Contracts figure, that's fine. Look, this is all public data, right? So as long as nobody asks us to do it, we'll do it, right? Yes, I gave the culture go ahead. But I said only use data that already exists. And yes, grab the health site visitor. We're not doing anything with health now here. So don't worry about it. That's not to do with this account. You guys are only worried about prompt to go on this account. Although I want to make sure the observability is still working, right? So the drain, please make sure it's still working, and we're capturing the visits to the website. But also I noticed the homepage hasn't been updated, right? What's going on? Are we stuck with design? I thought that we were doing more designs on this thing.",
+    "session": "https://claude.ai/code/session_016CrbJLBDcRJSva2DWpKKvV",
+    "event_uuid": "335a3fd2-1ce0-4f7b-b51f-69ddaf118777",
+    "at": "2026-12-16T02:40:52Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-16T02:42:52Z; the maestro relay matches",
+    "reading": "names-allow push yes if public; charge only for own content, not data-derived pages; free-for-good wording not approved; contracts figure kept; culture go with existing data only; health visitor id not this account; drain and home page asks"
+   }
+  ]
+ },
+ "follows": [
+  "records/2026-12-12__ipma-pages-never-charged-events-homepage-contacts.json"
+ ],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-16T02:42:52Z",
+ "expires": null,
+ "status": "in force item by item; no price, meter, wording or identifier approved"
+}
