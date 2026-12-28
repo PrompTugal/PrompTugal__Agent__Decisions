@@ -1,0 +1,29 @@
+{
+ "v": 2,
+ "id": "2026-12-28__merge-key-change",
+ "kind": "decision-words",
+ "item": "Dinis, 28 Dec 14:43:15Z, in cl-6.maestro's session: 'Merge key change' (the News__Data signing-key change for cl-6.data)",
+ "decision": "his word in force: merge the key change, the branch cl-6-data/key-rotation-2026-12-26 (head 0cbe7ffe1394eaa8dd3a57a28003aa19b6f2c62b, team/keys.json only) into News__Data dev. Done: dev is 0cbe7ffe. The words name the merge only; they do not name the SIG_BOOTSTRAP_ANCHOR override, which changes a security control. I have not read how the maestro put the question to him, so I do not record the override as covered; if the question he answered named it, that reading changes. It grants no other key, host, token or spend",
+ "summary": "Read at source (list_events, cl-6.maestro session, web_claude_ai, event 4faa7edd-983a-4fd2-af1d-6ccddcce1676). The maestro relayed it as about 12:37Z; the event time is 14:43:15Z. Checked by read-only fetch: News__Data dev is 0cbe7ffe, parent a1afffb (a fast-forward, no merge commit), one file team/keys.json (+25/-3). The maestro proposed anchor value 0cbe7ffe to security. With that anchor the key commit itself is not checked for signatures or trailers; its diff is the one I checked. The variable must be deleted after the first green run.",
+ "authority": {
+  "dinis": [
+   {
+    "dinis_words": "Merge key change",
+    "session": "https://claude.ai/code/session_016CrbJLBDcRJSva2DWpKKvV",
+    "event_uuid": "4faa7edd-983a-4fd2-af1d-6ccddcce1676",
+    "at": "2026-12-28T14:43:15Z",
+    "client": "web_claude_ai",
+    "checked_by_recorder": "read at source with list_events at 2026-12-28T14:45:15Z; maestro relay matches words, wrong time",
+    "reading": "merge the key change; override not named"
+   }
+  ]
+ },
+ "follows": [],
+ "decided_by": "Dinis Cruz",
+ "recorded_by": "cl-6.decisions@dinis",
+ "recorder_key": "sha256:9f5826203814dc0e",
+ "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+ "at": "2026-12-28T14:45:15Z",
+ "expires": null,
+ "status": "merge done; override not covered by these words as read"
+}
